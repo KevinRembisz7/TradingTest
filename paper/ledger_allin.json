@@ -1,18 +1,7 @@
 {
   "start": 500,
-  "equity": 503.23,
-  "open": {
-    "date": "2026-11-30",
-    "symbol": "BSX",
-    "qty": 11,
-    "fill": 45.41,
-    "fill_time": "10:26",
-    "stop": 44.86,
-    "target": 46.51,
-    "max_loss": 6.05,
-    "or_high": 45.07,
-    "or_low": 44.65
-  },
+  "equity": 497.07,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -229,6 +218,24 @@
       "pnl": -0.7,
       "ret_pct": -0.14,
       "equity": 503.23
+    },
+    {
+      "date": "2026-11-30",
+      "symbol": "BSX",
+      "qty": 11,
+      "fill": 45.41,
+      "fill_time": "10:26",
+      "stop": 44.86,
+      "target": 46.51,
+      "max_loss": 6.05,
+      "or_high": 45.07,
+      "or_low": 44.65,
+      "exit": 44.85,
+      "exit_how": "stop",
+      "exit_time": "11:00",
+      "pnl": -6.16,
+      "ret_pct": -1.22,
+      "equity": 497.07
     }
   ]
 }

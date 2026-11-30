@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 454.92,
-  "open": {
-    "date": "2026-11-30",
-    "symbol": "SHAZ",
-    "qty": 41,
-    "fill": 22.1,
-    "fill_time": "10:26",
-    "stop": 19.04,
-    "target": null,
-    "max_loss": 125.46,
-    "or_high": 22.0,
-    "or_low": 19.05,
-    "leverage": 2.0,
-    "range_pct": 15.49
-  },
+  "equity": 434.83,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -195,6 +182,26 @@
       "pnl": -0.76,
       "ret_pct": -0.17,
       "equity": 454.92
+    },
+    {
+      "date": "2026-11-30",
+      "symbol": "SHAZ",
+      "qty": 41,
+      "fill": 22.1,
+      "fill_time": "10:26",
+      "stop": 19.04,
+      "target": null,
+      "max_loss": 125.46,
+      "or_high": 22.0,
+      "or_low": 19.05,
+      "leverage": 2.0,
+      "range_pct": 15.49,
+      "exit": 21.61,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -20.09,
+      "ret_pct": -4.42,
+      "equity": 434.83
     }
   ]
 }
