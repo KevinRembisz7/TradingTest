@@ -1,19 +1,7 @@
 {
   "start": 500.0,
-  "equity": 498.59,
-  "open": {
-    "date": "2026-12-01",
-    "symbol": "DELL",
-    "qty": 1,
-    "fill": 343.3,
-    "fill_time": "10:27",
-    "stop": 337.39,
-    "target": 355.12,
-    "max_loss": 5.91,
-    "or_high": 341.28,
-    "or_low": 333.5,
-    "skipped": []
-  },
+  "equity": 506.88,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -248,6 +236,24 @@
       "pnl": -5.04,
       "ret_pct": -1.0,
       "equity": 498.59
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "DELL",
+      "qty": 1,
+      "fill": 343.3,
+      "fill_time": "10:27",
+      "stop": 337.39,
+      "target": 355.12,
+      "max_loss": 5.91,
+      "or_high": 341.28,
+      "or_low": 333.5,
+      "exit": 351.59,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 8.29,
+      "ret_pct": 1.66,
+      "equity": 506.88
     }
   ]
 }

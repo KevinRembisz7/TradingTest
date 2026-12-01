@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 434.83,
-  "open": {
-    "date": "2026-12-01",
-    "symbol": "JEM",
-    "qty": 156,
-    "fill": 5.56,
-    "fill_time": "10:27",
-    "stop": 3.52,
-    "target": null,
-    "max_loss": 318.24,
-    "or_high": 4.09,
-    "or_low": 3.53,
-    "leverage": 2.0,
-    "range_pct": 15.86
-  },
+  "equity": 1792.03,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -215,6 +202,26 @@
       "pnl": -20.09,
       "ret_pct": -4.42,
       "equity": 434.83
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "JEM",
+      "qty": 156,
+      "fill": 5.56,
+      "fill_time": "10:27",
+      "stop": 3.52,
+      "target": null,
+      "max_loss": 318.24,
+      "or_high": 4.09,
+      "or_low": 3.53,
+      "leverage": 2.0,
+      "range_pct": 15.86,
+      "exit": 14.26,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 1357.2,
+      "ret_pct": 312.12,
+      "equity": 1792.03
     }
   ]
 }
