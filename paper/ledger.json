@@ -1,7 +1,19 @@
 {
   "start": 500.0,
   "equity": 498.59,
-  "open": null,
+  "open": {
+    "date": "2026-12-01",
+    "symbol": "DELL",
+    "qty": 1,
+    "fill": 343.3,
+    "fill_time": "10:27",
+    "stop": 337.39,
+    "target": 355.12,
+    "max_loss": 5.91,
+    "or_high": 341.28,
+    "or_low": 333.5,
+    "skipped": []
+  },
   "days": [
     {
       "date": "2026-11-11",

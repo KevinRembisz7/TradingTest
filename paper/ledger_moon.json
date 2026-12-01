@@ -1,7 +1,20 @@
 {
   "start": 500,
   "equity": 434.83,
-  "open": null,
+  "open": {
+    "date": "2026-12-01",
+    "symbol": "JEM",
+    "qty": 156,
+    "fill": 5.56,
+    "fill_time": "10:27",
+    "stop": 3.52,
+    "target": null,
+    "max_loss": 318.24,
+    "or_high": 4.09,
+    "or_low": 3.53,
+    "leverage": 2.0,
+    "range_pct": 15.86
+  },
   "days": [
     {
       "date": "2026-11-16",
