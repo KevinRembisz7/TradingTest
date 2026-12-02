@@ -1,7 +1,20 @@
 {
   "start": 500,
   "equity": 1792.03,
-  "open": null,
+  "open": {
+    "date": "2026-12-02",
+    "symbol": "USAR",
+    "qty": 452,
+    "fill": 7.92,
+    "fill_time": "10:27",
+    "stop": 7.14,
+    "target": null,
+    "max_loss": 352.56,
+    "or_high": 7.8,
+    "or_low": 7.15,
+    "leverage": 2.0,
+    "range_pct": 9.09
+  },
   "days": [
     {
       "date": "2026-11-16",

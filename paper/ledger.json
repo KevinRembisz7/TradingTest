@@ -1,7 +1,19 @@
 {
   "start": 500.0,
   "equity": 506.88,
-  "open": null,
+  "open": {
+    "date": "2026-12-02",
+    "symbol": "MRSH",
+    "qty": 2,
+    "fill": 214.52,
+    "fill_time": "10:27",
+    "stop": 213.2,
+    "target": 217.16,
+    "max_loss": 2.64,
+    "or_high": 214.0,
+    "or_low": 212.4,
+    "skipped": []
+  },
   "days": [
     {
       "date": "2026-11-11",
