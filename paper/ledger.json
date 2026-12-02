@@ -1,19 +1,7 @@
 {
   "start": 500.0,
-  "equity": 506.88,
-  "open": {
-    "date": "2026-12-02",
-    "symbol": "MRSH",
-    "qty": 2,
-    "fill": 214.52,
-    "fill_time": "10:27",
-    "stop": 213.2,
-    "target": 217.16,
-    "max_loss": 2.64,
-    "or_high": 214.0,
-    "or_low": 212.4,
-    "skipped": []
-  },
+  "equity": 507.0,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -266,6 +254,24 @@
       "pnl": 8.29,
       "ret_pct": 1.66,
       "equity": 506.88
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "MRSH",
+      "qty": 2,
+      "fill": 214.52,
+      "fill_time": "10:27",
+      "stop": 213.2,
+      "target": 217.16,
+      "max_loss": 2.64,
+      "or_high": 214.0,
+      "or_low": 212.4,
+      "exit": 214.58,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 0.12,
+      "ret_pct": 0.02,
+      "equity": 507.0
     }
   ]
 }

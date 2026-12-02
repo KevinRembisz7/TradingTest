@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 1792.03,
-  "open": {
-    "date": "2026-12-02",
-    "symbol": "USAR",
-    "qty": 452,
-    "fill": 7.92,
-    "fill_time": "10:27",
-    "stop": 7.14,
-    "target": null,
-    "max_loss": 352.56,
-    "or_high": 7.8,
-    "or_low": 7.15,
-    "leverage": 2.0,
-    "range_pct": 9.09
-  },
+  "equity": 1914.07,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -235,6 +222,26 @@
       "pnl": 1357.2,
       "ret_pct": 312.12,
       "equity": 1792.03
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "USAR",
+      "qty": 452,
+      "fill": 7.92,
+      "fill_time": "10:27",
+      "stop": 7.14,
+      "target": null,
+      "max_loss": 352.56,
+      "or_high": 7.8,
+      "or_low": 7.15,
+      "leverage": 2.0,
+      "range_pct": 9.09,
+      "exit": 8.19,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 122.04,
+      "ret_pct": 6.81,
+      "equity": 1914.07
     }
   ]
 }
