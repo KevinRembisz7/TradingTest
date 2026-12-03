@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 1914.07,
-  "open": {
-    "date": "2026-12-03",
-    "symbol": "NTSK",
-    "qty": 102,
-    "fill": 37.21,
-    "fill_time": "10:27",
-    "stop": 31.5,
-    "target": null,
-    "max_loss": 582.42,
-    "or_high": 35.7,
-    "or_low": 31.51,
-    "leverage": 2.0,
-    "range_pct": 13.3
-  },
+  "equity": 1834.51,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -255,6 +242,26 @@
       "pnl": 122.04,
       "ret_pct": 6.81,
       "equity": 1914.07
+    },
+    {
+      "date": "2026-12-03",
+      "symbol": "NTSK",
+      "qty": 102,
+      "fill": 37.21,
+      "fill_time": "10:27",
+      "stop": 31.5,
+      "target": null,
+      "max_loss": 582.42,
+      "or_high": 35.7,
+      "or_low": 31.51,
+      "leverage": 2.0,
+      "range_pct": 13.3,
+      "exit": 36.43,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -79.56,
+      "ret_pct": -4.16,
+      "equity": 1834.51
     }
   ]
 }
