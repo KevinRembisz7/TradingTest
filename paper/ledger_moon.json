@@ -1,7 +1,20 @@
 {
   "start": 500,
   "equity": 1914.07,
-  "open": null,
+  "open": {
+    "date": "2026-12-03",
+    "symbol": "NTSK",
+    "qty": 102,
+    "fill": 37.21,
+    "fill_time": "10:27",
+    "stop": 31.5,
+    "target": null,
+    "max_loss": 582.42,
+    "or_high": 35.7,
+    "or_low": 31.51,
+    "leverage": 2.0,
+    "range_pct": 13.3
+  },
   "days": [
     {
       "date": "2026-11-16",

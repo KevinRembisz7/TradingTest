@@ -1,7 +1,21 @@
 {
   "start": 500.0,
   "equity": 507.0,
-  "open": null,
+  "open": {
+    "date": "2026-12-03",
+    "symbol": "ASX",
+    "qty": 12,
+    "fill": 35.62,
+    "fill_time": "10:27",
+    "stop": 35.07,
+    "target": 36.72,
+    "max_loss": 6.6,
+    "or_high": 35.39,
+    "or_low": 34.76,
+    "skipped": [
+      "AMD: back under its range high"
+    ]
+  },
   "days": [
     {
       "date": "2026-11-11",
