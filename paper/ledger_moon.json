@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 1834.51,
-  "open": {
-    "date": "2026-12-04",
-    "symbol": "VEEV",
-    "qty": 13,
-    "fill": 271.89,
-    "fill_time": "10:27",
-    "stop": 242.34,
-    "target": null,
-    "max_loss": 384.15,
-    "or_high": 270.88,
-    "or_low": 242.35,
-    "leverage": 2.0,
-    "range_pct": 11.77
-  },
+  "equity": 1869.09,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -275,6 +262,26 @@
       "pnl": -79.56,
       "ret_pct": -4.16,
       "equity": 1834.51
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "VEEV",
+      "qty": 13,
+      "fill": 271.89,
+      "fill_time": "10:27",
+      "stop": 242.34,
+      "target": null,
+      "max_loss": 384.15,
+      "or_high": 270.88,
+      "or_low": 242.35,
+      "leverage": 2.0,
+      "range_pct": 11.77,
+      "exit": 274.55,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 34.58,
+      "ret_pct": 1.88,
+      "equity": 1869.09
     }
   ]
 }
