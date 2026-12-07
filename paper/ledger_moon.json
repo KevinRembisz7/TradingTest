@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 1869.09,
-  "open": {
-    "date": "2026-12-07",
-    "symbol": "VEEA",
-    "qty": 409,
-    "fill": 9.13,
-    "fill_time": "10:27",
-    "stop": 5.74,
-    "target": null,
-    "max_loss": 1386.51,
-    "or_high": 8.6,
-    "or_low": 5.75,
-    "leverage": 2.0,
-    "range_pct": 49.57
-  },
+  "equity": 1586.88,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -295,6 +282,26 @@
       "pnl": 34.58,
       "ret_pct": 1.88,
       "equity": 1869.09
+    },
+    {
+      "date": "2026-12-07",
+      "symbol": "VEEA",
+      "qty": 409,
+      "fill": 9.13,
+      "fill_time": "10:27",
+      "stop": 5.74,
+      "target": null,
+      "max_loss": 1386.51,
+      "or_high": 8.6,
+      "or_low": 5.75,
+      "leverage": 2.0,
+      "range_pct": 49.57,
+      "exit": 8.44,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -282.21,
+      "ret_pct": -15.1,
+      "equity": 1586.88
     }
   ]
 }

@@ -1,18 +1,7 @@
 {
   "start": 500,
-  "equity": 498.33,
-  "open": {
-    "date": "2026-12-07",
-    "symbol": "ARM",
-    "qty": 3,
-    "fill": 156.14,
-    "fill_time": "10:27",
-    "stop": 152.66,
-    "target": 163.1,
-    "max_loss": 10.44,
-    "or_high": 155.0,
-    "or_low": 150.33
-  },
+  "equity": 487.86,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -319,6 +308,24 @@
       "pnl": -4.77,
       "ret_pct": -0.95,
       "equity": 498.33
+    },
+    {
+      "date": "2026-12-07",
+      "symbol": "ARM",
+      "qty": 3,
+      "fill": 156.14,
+      "fill_time": "10:27",
+      "stop": 152.66,
+      "target": 163.1,
+      "max_loss": 10.44,
+      "or_high": 155.0,
+      "or_low": 150.33,
+      "exit": 152.65,
+      "exit_how": "stop",
+      "exit_time": "14:35",
+      "pnl": -10.47,
+      "ret_pct": -2.1,
+      "equity": 487.86
     }
   ]
 }
