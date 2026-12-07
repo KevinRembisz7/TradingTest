@@ -1,7 +1,19 @@
 {
   "start": 500.0,
   "equity": 501.78,
-  "open": null,
+  "open": {
+    "date": "2026-12-07",
+    "symbol": "ARM",
+    "qty": 2,
+    "fill": 156.14,
+    "fill_time": "10:27",
+    "stop": 152.66,
+    "target": 163.1,
+    "max_loss": 6.96,
+    "or_high": 155.0,
+    "or_low": 150.33,
+    "skipped": []
+  },
   "days": [
     {
       "date": "2026-11-11",

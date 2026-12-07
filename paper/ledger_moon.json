@@ -1,7 +1,20 @@
 {
   "start": 500,
   "equity": 1869.09,
-  "open": null,
+  "open": {
+    "date": "2026-12-07",
+    "symbol": "VEEA",
+    "qty": 409,
+    "fill": 9.13,
+    "fill_time": "10:27",
+    "stop": 5.74,
+    "target": null,
+    "max_loss": 1386.51,
+    "or_high": 8.6,
+    "or_low": 5.75,
+    "leverage": 2.0,
+    "range_pct": 49.57
+  },
   "days": [
     {
       "date": "2026-11-16",
