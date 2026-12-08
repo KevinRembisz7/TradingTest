@@ -1,21 +1,7 @@
 {
   "start": 500.0,
-  "equity": 494.8,
-  "open": {
-    "date": "2026-12-08",
-    "symbol": "CRL",
-    "qty": 1,
-    "fill": 340.35,
-    "fill_time": "10:27",
-    "stop": 337.2,
-    "target": 346.65,
-    "max_loss": 3.15,
-    "or_high": 340.01,
-    "or_low": 334.4,
-    "skipped": [
-      "CHTR: back under its range high"
-    ]
-  },
+  "equity": 491.64,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -340,6 +326,24 @@
       "pnl": -6.98,
       "ret_pct": -1.39,
       "equity": 494.8
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "CRL",
+      "qty": 1,
+      "fill": 340.35,
+      "fill_time": "10:27",
+      "stop": 337.2,
+      "target": 346.65,
+      "max_loss": 3.15,
+      "or_high": 340.01,
+      "or_low": 334.4,
+      "exit": 337.19,
+      "exit_how": "stop",
+      "exit_time": "11:40",
+      "pnl": -3.16,
+      "ret_pct": -0.64,
+      "equity": 491.64
     }
   ]
 }

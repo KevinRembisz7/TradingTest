@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 1586.88,
-  "open": {
-    "date": "2026-12-08",
-    "symbol": "QNT",
-    "qty": 62,
-    "fill": 51.16,
-    "fill_time": "10:27",
-    "stop": 47.5,
-    "target": null,
-    "max_loss": 226.92,
-    "or_high": 51.0,
-    "or_low": 47.51,
-    "leverage": 2.0,
-    "range_pct": 7.35
-  },
+  "equity": 1609.82,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -315,6 +302,26 @@
       "pnl": -282.21,
       "ret_pct": -15.1,
       "equity": 1586.88
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "QNT",
+      "qty": 62,
+      "fill": 51.16,
+      "fill_time": "10:27",
+      "stop": 47.5,
+      "target": null,
+      "max_loss": 226.92,
+      "or_high": 51.0,
+      "or_low": 47.51,
+      "leverage": 2.0,
+      "range_pct": 7.35,
+      "exit": 51.53,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 22.94,
+      "ret_pct": 1.45,
+      "equity": 1609.82
     }
   ]
 }
