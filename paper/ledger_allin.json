@@ -1,7 +1,18 @@
 {
   "start": 500,
   "equity": 487.86,
-  "open": null,
+  "open": {
+    "date": "2026-12-08",
+    "symbol": "CRL",
+    "qty": 1,
+    "fill": 340.35,
+    "fill_time": "10:27",
+    "stop": 337.2,
+    "target": 346.65,
+    "max_loss": 3.15,
+    "or_high": 340.01,
+    "or_low": 334.4
+  },
   "days": [
     {
       "date": "2026-11-11",
