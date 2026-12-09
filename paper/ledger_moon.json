@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 1609.82,
-  "open": {
-    "date": "2026-12-09",
-    "symbol": "MBX",
-    "qty": 41,
-    "fill": 78.51,
-    "fill_time": "10:27",
-    "stop": 63.15,
-    "target": null,
-    "max_loss": 629.76,
-    "or_high": 70.75,
-    "or_low": 63.16,
-    "leverage": 2.0,
-    "range_pct": 12.02
-  },
+  "equity": 1677.88,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -335,6 +322,26 @@
       "pnl": 22.94,
       "ret_pct": 1.45,
       "equity": 1609.82
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "MBX",
+      "qty": 41,
+      "fill": 78.51,
+      "fill_time": "10:27",
+      "stop": 63.15,
+      "target": null,
+      "max_loss": 629.76,
+      "or_high": 70.75,
+      "or_low": 63.16,
+      "leverage": 2.0,
+      "range_pct": 12.02,
+      "exit": 80.17,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 68.06,
+      "ret_pct": 4.23,
+      "equity": 1677.88
     }
   ]
 }

@@ -1,25 +1,7 @@
 {
   "start": 500.0,
-  "equity": 491.64,
-  "open": {
-    "date": "2026-12-09",
-    "symbol": "WDC",
-    "qty": 1,
-    "fill": 305.94,
-    "fill_time": "10:27",
-    "stop": 299.95,
-    "target": 317.92,
-    "max_loss": 5.99,
-    "or_high": 305.68,
-    "or_low": 294.22,
-    "skipped": [
-      "APH: back under its range high",
-      "CAT: back under its range high",
-      "NEM: back under its range high",
-      "RGTI: back under its range high",
-      "SNOW: back under its range high"
-    ]
-  },
+  "equity": 496.07,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -362,6 +344,24 @@
       "pnl": -3.16,
       "ret_pct": -0.64,
       "equity": 491.64
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "WDC",
+      "qty": 1,
+      "fill": 305.94,
+      "fill_time": "10:27",
+      "stop": 299.95,
+      "target": 317.92,
+      "max_loss": 5.99,
+      "or_high": 305.68,
+      "or_low": 294.22,
+      "exit": 310.37,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 4.43,
+      "ret_pct": 0.9,
+      "equity": 496.07
     }
   ]
 }
