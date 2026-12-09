@@ -1,7 +1,20 @@
 {
   "start": 500,
   "equity": 1609.82,
-  "open": null,
+  "open": {
+    "date": "2026-12-09",
+    "symbol": "MBX",
+    "qty": 41,
+    "fill": 78.51,
+    "fill_time": "10:27",
+    "stop": 63.15,
+    "target": null,
+    "max_loss": 629.76,
+    "or_high": 70.75,
+    "or_low": 63.16,
+    "leverage": 2.0,
+    "range_pct": 12.02
+  },
   "days": [
     {
       "date": "2026-11-16",

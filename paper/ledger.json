@@ -1,7 +1,25 @@
 {
   "start": 500.0,
   "equity": 491.64,
-  "open": null,
+  "open": {
+    "date": "2026-12-09",
+    "symbol": "WDC",
+    "qty": 1,
+    "fill": 305.94,
+    "fill_time": "10:27",
+    "stop": 299.95,
+    "target": 317.92,
+    "max_loss": 5.99,
+    "or_high": 305.68,
+    "or_low": 294.22,
+    "skipped": [
+      "APH: back under its range high",
+      "CAT: back under its range high",
+      "NEM: back under its range high",
+      "RGTI: back under its range high",
+      "SNOW: back under its range high"
+    ]
+  },
   "days": [
     {
       "date": "2026-11-11",
