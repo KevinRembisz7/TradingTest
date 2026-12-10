@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 1677.88,
-  "open": {
-    "date": "2026-12-10",
-    "symbol": "BIOA",
-    "qty": 468,
-    "fill": 7.17,
-    "fill_time": "10:26",
-    "stop": 5.55,
-    "target": null,
-    "max_loss": 758.16,
-    "or_high": 6.58,
-    "or_low": 5.56,
-    "leverage": 2.0,
-    "range_pct": 18.35
-  },
+  "equity": 1415.8,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -355,6 +342,26 @@
       "pnl": 68.06,
       "ret_pct": 4.23,
       "equity": 1677.88
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "BIOA",
+      "qty": 468,
+      "fill": 7.17,
+      "fill_time": "10:26",
+      "stop": 5.55,
+      "target": null,
+      "max_loss": 758.16,
+      "or_high": 6.58,
+      "or_low": 5.56,
+      "leverage": 2.0,
+      "range_pct": 18.35,
+      "exit": 6.61,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -262.08,
+      "ret_pct": -15.62,
+      "equity": 1415.8
     }
   ]
 }

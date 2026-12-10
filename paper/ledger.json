@@ -1,21 +1,7 @@
 {
   "start": 500.0,
-  "equity": 496.07,
-  "open": {
-    "date": "2026-12-10",
-    "symbol": "MBX",
-    "qty": 2,
-    "fill": 82.33,
-    "fill_time": "10:26",
-    "stop": 78.51,
-    "target": 89.97,
-    "max_loss": 7.64,
-    "or_high": 81.45,
-    "or_low": 75.58,
-    "skipped": [
-      "HUM: sizing refused (No order: one share risks $11.32 (entry 434.09 minus stop 422.77), more than your $9.92 ma)"
-    ]
-  },
+  "equity": 497.67,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -376,6 +362,24 @@
       "pnl": 4.43,
       "ret_pct": 0.9,
       "equity": 496.07
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "MBX",
+      "qty": 2,
+      "fill": 82.33,
+      "fill_time": "10:26",
+      "stop": 78.51,
+      "target": 89.97,
+      "max_loss": 7.64,
+      "or_high": 81.45,
+      "or_low": 75.58,
+      "exit": 83.13,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 1.6,
+      "ret_pct": 0.32,
+      "equity": 497.67
     }
   ]
 }
