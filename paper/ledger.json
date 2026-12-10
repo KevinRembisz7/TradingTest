@@ -1,7 +1,21 @@
 {
   "start": 500.0,
   "equity": 496.07,
-  "open": null,
+  "open": {
+    "date": "2026-12-10",
+    "symbol": "MBX",
+    "qty": 2,
+    "fill": 82.33,
+    "fill_time": "10:26",
+    "stop": 78.51,
+    "target": 89.97,
+    "max_loss": 7.64,
+    "or_high": 81.45,
+    "or_low": 75.58,
+    "skipped": [
+      "HUM: sizing refused (No order: one share risks $11.32 (entry 434.09 minus stop 422.77), more than your $9.92 ma)"
+    ]
+  },
   "days": [
     {
       "date": "2026-11-11",

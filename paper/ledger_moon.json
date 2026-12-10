@@ -1,7 +1,20 @@
 {
   "start": 500,
   "equity": 1677.88,
-  "open": null,
+  "open": {
+    "date": "2026-12-10",
+    "symbol": "BIOA",
+    "qty": 468,
+    "fill": 7.17,
+    "fill_time": "10:26",
+    "stop": 5.55,
+    "target": null,
+    "max_loss": 758.16,
+    "or_high": 6.58,
+    "or_low": 5.56,
+    "leverage": 2.0,
+    "range_pct": 18.35
+  },
   "days": [
     {
       "date": "2026-11-16",
