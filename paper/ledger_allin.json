@@ -1,18 +1,7 @@
 {
   "start": 500,
-  "equity": 493.13,
-  "open": {
-    "date": "2026-12-11",
-    "symbol": "APO",
-    "qty": 4,
-    "fill": 113.76,
-    "fill_time": "10:27",
-    "stop": 112.66,
-    "target": 115.96,
-    "max_loss": 4.4,
-    "or_high": 113.61,
-    "or_low": 111.71
-  },
+  "equity": 488.69,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -391,6 +380,24 @@
       "pnl": 4.0,
       "ret_pct": 0.82,
       "equity": 493.13
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "APO",
+      "qty": 4,
+      "fill": 113.76,
+      "fill_time": "10:27",
+      "stop": 112.66,
+      "target": 115.96,
+      "max_loss": 4.4,
+      "or_high": 113.61,
+      "or_low": 111.71,
+      "exit": 112.65,
+      "exit_how": "stop",
+      "exit_time": "14:00",
+      "pnl": -4.44,
+      "ret_pct": -0.9,
+      "equity": 488.69
     }
   ]
 }
