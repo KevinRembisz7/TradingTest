@@ -1,7 +1,19 @@
 {
   "start": 500.0,
   "equity": 497.67,
-  "open": null,
+  "open": {
+    "date": "2026-12-11",
+    "symbol": "APO",
+    "qty": 3,
+    "fill": 113.76,
+    "fill_time": "10:27",
+    "stop": 112.66,
+    "target": 115.96,
+    "max_loss": 3.3,
+    "or_high": 113.61,
+    "or_low": 111.71,
+    "skipped": []
+  },
   "days": [
     {
       "date": "2026-11-11",

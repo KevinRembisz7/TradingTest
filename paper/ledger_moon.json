@@ -1,7 +1,20 @@
 {
   "start": 500,
   "equity": 1415.8,
-  "open": null,
+  "open": {
+    "date": "2026-12-11",
+    "symbol": "DNTH",
+    "qty": 27,
+    "fill": 101.45,
+    "fill_time": "10:27",
+    "stop": 93.07,
+    "target": null,
+    "max_loss": 226.26,
+    "or_high": 100.24,
+    "or_low": 93.08,
+    "leverage": 2.0,
+    "range_pct": 7.69
+  },
   "days": [
     {
       "date": "2026-11-16",
