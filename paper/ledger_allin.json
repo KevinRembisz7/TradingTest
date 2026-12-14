@@ -1,18 +1,7 @@
 {
   "start": 500,
-  "equity": 488.69,
-  "open": {
-    "date": "2026-12-14",
-    "symbol": "HWM",
-    "qty": 2,
-    "fill": 237.21,
-    "fill_time": "10:27",
-    "stop": 234.44,
-    "target": 242.75,
-    "max_loss": 5.54,
-    "or_high": 236.4,
-    "or_low": 232.49
-  },
+  "equity": 490.17,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -409,6 +398,24 @@
       "pnl": -4.44,
       "ret_pct": -0.9,
       "equity": 488.69
+    },
+    {
+      "date": "2026-12-14",
+      "symbol": "HWM",
+      "qty": 2,
+      "fill": 237.21,
+      "fill_time": "10:27",
+      "stop": 234.44,
+      "target": 242.75,
+      "max_loss": 5.54,
+      "or_high": 236.4,
+      "or_low": 232.49,
+      "exit": 237.95,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 1.48,
+      "ret_pct": 0.3,
+      "equity": 490.17
     }
   ]
 }

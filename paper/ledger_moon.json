@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 1378.0,
-  "open": {
-    "date": "2026-12-14",
-    "symbol": "DDOG",
-    "qty": 15,
-    "fill": 182.41,
-    "fill_time": "10:27",
-    "stop": 165.34,
-    "target": null,
-    "max_loss": 256.05,
-    "or_high": 180.16,
-    "or_low": 165.35,
-    "leverage": 2.0,
-    "range_pct": 8.96
-  },
+  "equity": 1293.1,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -395,6 +382,26 @@
       "pnl": -37.8,
       "ret_pct": -2.67,
       "equity": 1378.0
+    },
+    {
+      "date": "2026-12-14",
+      "symbol": "DDOG",
+      "qty": 15,
+      "fill": 182.41,
+      "fill_time": "10:27",
+      "stop": 165.34,
+      "target": null,
+      "max_loss": 256.05,
+      "or_high": 180.16,
+      "or_low": 165.35,
+      "leverage": 2.0,
+      "range_pct": 8.96,
+      "exit": 176.75,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -84.9,
+      "ret_pct": -6.16,
+      "equity": 1293.1
     }
   ]
 }
