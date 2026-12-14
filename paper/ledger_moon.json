@@ -1,7 +1,20 @@
 {
   "start": 500,
   "equity": 1378.0,
-  "open": null,
+  "open": {
+    "date": "2026-12-14",
+    "symbol": "DDOG",
+    "qty": 15,
+    "fill": 182.41,
+    "fill_time": "10:27",
+    "stop": 165.34,
+    "target": null,
+    "max_loss": 256.05,
+    "or_high": 180.16,
+    "or_low": 165.35,
+    "leverage": 2.0,
+    "range_pct": 8.96
+  },
   "days": [
     {
       "date": "2026-11-16",
