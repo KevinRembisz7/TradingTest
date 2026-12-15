@@ -1,18 +1,7 @@
 {
   "start": 500,
-  "equity": 490.17,
-  "open": {
-    "date": "2026-12-15",
-    "symbol": "ASND",
-    "qty": 1,
-    "fill": 271.26,
-    "fill_time": "10:27",
-    "stop": 267.92,
-    "target": 277.94,
-    "max_loss": 3.34,
-    "or_high": 270.1,
-    "or_low": 265.75
-  },
+  "equity": 486.82,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -427,6 +416,24 @@
       "pnl": 1.48,
       "ret_pct": 0.3,
       "equity": 490.17
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "ASND",
+      "qty": 1,
+      "fill": 271.26,
+      "fill_time": "10:27",
+      "stop": 267.92,
+      "target": 277.94,
+      "max_loss": 3.34,
+      "or_high": 270.1,
+      "or_low": 265.75,
+      "exit": 267.91,
+      "exit_how": "stop",
+      "exit_time": "11:55",
+      "pnl": -3.35,
+      "ret_pct": -0.68,
+      "equity": 486.82
     }
   ]
 }

@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 1293.1,
-  "open": {
-    "date": "2026-12-15",
-    "symbol": "NET",
-    "qty": 7,
-    "fill": 333.88,
-    "fill_time": "10:27",
-    "stop": 313.36,
-    "target": null,
-    "max_loss": 143.64,
-    "or_high": 331.86,
-    "or_low": 313.37,
-    "leverage": 2.0,
-    "range_pct": 5.9
-  },
+  "equity": 1357.64,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -415,6 +402,26 @@
       "pnl": -84.9,
       "ret_pct": -6.16,
       "equity": 1293.1
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "NET",
+      "qty": 7,
+      "fill": 333.88,
+      "fill_time": "10:27",
+      "stop": 313.36,
+      "target": null,
+      "max_loss": 143.64,
+      "or_high": 331.86,
+      "or_low": 313.37,
+      "leverage": 2.0,
+      "range_pct": 5.9,
+      "exit": 343.1,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 64.54,
+      "ret_pct": 4.99,
+      "equity": 1357.64
     }
   ]
 }
