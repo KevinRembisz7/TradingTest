@@ -1,7 +1,20 @@
 {
   "start": 500,
   "equity": 1293.1,
-  "open": null,
+  "open": {
+    "date": "2026-12-15",
+    "symbol": "NET",
+    "qty": 7,
+    "fill": 333.88,
+    "fill_time": "10:27",
+    "stop": 313.36,
+    "target": null,
+    "max_loss": 143.64,
+    "or_high": 331.86,
+    "or_low": 313.37,
+    "leverage": 2.0,
+    "range_pct": 5.9
+  },
   "days": [
     {
       "date": "2026-11-16",

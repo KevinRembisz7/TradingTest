@@ -1,7 +1,18 @@
 {
   "start": 500,
   "equity": 490.17,
-  "open": null,
+  "open": {
+    "date": "2026-12-15",
+    "symbol": "ASND",
+    "qty": 1,
+    "fill": 271.26,
+    "fill_time": "10:27",
+    "stop": 267.92,
+    "target": 277.94,
+    "max_loss": 3.34,
+    "or_high": 270.1,
+    "or_low": 265.75
+  },
   "days": [
     {
       "date": "2026-11-11",
