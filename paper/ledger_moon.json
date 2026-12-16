@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 1357.64,
-  "open": {
-    "date": "2026-12-16",
-    "symbol": "KOD",
-    "qty": 21,
-    "fill": 126.89,
-    "fill_time": "10:28",
-    "stop": 116.68,
-    "target": null,
-    "max_loss": 214.41,
-    "or_high": 124.86,
-    "or_low": 116.69,
-    "leverage": 2.0,
-    "range_pct": 7.0
-  },
+  "equity": 1488.89,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -435,6 +422,26 @@
       "pnl": 64.54,
       "ret_pct": 4.99,
       "equity": 1357.64
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "KOD",
+      "qty": 21,
+      "fill": 126.89,
+      "fill_time": "10:28",
+      "stop": 116.68,
+      "target": null,
+      "max_loss": 214.41,
+      "or_high": 124.86,
+      "or_low": 116.69,
+      "leverage": 2.0,
+      "range_pct": 7.0,
+      "exit": 133.14,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 131.25,
+      "ret_pct": 9.67,
+      "equity": 1488.89
     }
   ]
 }

@@ -1,18 +1,7 @@
 {
   "start": 500,
-  "equity": 486.82,
-  "open": {
-    "date": "2026-12-16",
-    "symbol": "CTAS",
-    "qty": 2,
-    "fill": 215.54,
-    "fill_time": "10:28",
-    "stop": 214.63,
-    "target": 217.36,
-    "max_loss": 1.82,
-    "or_high": 215.39,
-    "or_low": 213.87
-  },
+  "equity": 484.98,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -445,6 +434,24 @@
       "pnl": -3.35,
       "ret_pct": -0.68,
       "equity": 486.82
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "CTAS",
+      "qty": 2,
+      "fill": 215.54,
+      "fill_time": "10:28",
+      "stop": 214.63,
+      "target": 217.36,
+      "max_loss": 1.82,
+      "or_high": 215.39,
+      "or_low": 213.87,
+      "exit": 214.62,
+      "exit_how": "stop",
+      "exit_time": "11:05",
+      "pnl": -1.84,
+      "ret_pct": -0.38,
+      "equity": 484.98
     }
   ]
 }
