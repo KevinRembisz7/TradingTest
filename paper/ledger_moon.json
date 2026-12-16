@@ -1,7 +1,20 @@
 {
   "start": 500,
   "equity": 1357.64,
-  "open": null,
+  "open": {
+    "date": "2026-12-16",
+    "symbol": "KOD",
+    "qty": 21,
+    "fill": 126.89,
+    "fill_time": "10:28",
+    "stop": 116.68,
+    "target": null,
+    "max_loss": 214.41,
+    "or_high": 124.86,
+    "or_low": 116.69,
+    "leverage": 2.0,
+    "range_pct": 7.0
+  },
   "days": [
     {
       "date": "2026-11-16",

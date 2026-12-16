@@ -1,7 +1,18 @@
 {
   "start": 500,
   "equity": 486.82,
-  "open": null,
+  "open": {
+    "date": "2026-12-16",
+    "symbol": "CTAS",
+    "qty": 2,
+    "fill": 215.54,
+    "fill_time": "10:28",
+    "stop": 214.63,
+    "target": 217.36,
+    "max_loss": 1.82,
+    "or_high": 215.39,
+    "or_low": 213.87
+  },
   "days": [
     {
       "date": "2026-11-11",
