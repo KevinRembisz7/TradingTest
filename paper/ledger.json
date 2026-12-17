@@ -1,21 +1,7 @@
 {
   "start": 500.0,
-  "equity": 489.89,
-  "open": {
-    "date": "2026-12-17",
-    "symbol": "HUM",
-    "qty": 1,
-    "fill": 430.01,
-    "fill_time": "10:27",
-    "stop": 424.01,
-    "target": 442.01,
-    "max_loss": 6.0,
-    "or_high": 429.7,
-    "or_low": 418.32,
-    "skipped": [
-      "FLEX: back under its range high"
-    ]
-  },
+  "equity": 489.63,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -466,6 +452,24 @@
       "pnl": -1.84,
       "ret_pct": -0.37,
       "equity": 489.89
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "HUM",
+      "qty": 1,
+      "fill": 430.01,
+      "fill_time": "10:27",
+      "stop": 424.01,
+      "target": 442.01,
+      "max_loss": 6.0,
+      "or_high": 429.7,
+      "or_low": 418.32,
+      "exit": 429.75,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -0.26,
+      "ret_pct": -0.05,
+      "equity": 489.63
     }
   ]
 }

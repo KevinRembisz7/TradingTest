@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 1488.89,
-  "open": {
-    "date": "2026-12-17",
-    "symbol": "MRNA",
-    "qty": 10,
-    "fill": 274.39,
-    "fill_time": "10:27",
-    "stop": 241.56,
-    "target": null,
-    "max_loss": 328.3,
-    "or_high": 262.03,
-    "or_low": 241.57,
-    "leverage": 2.0,
-    "range_pct": 8.47
-  },
+  "equity": 1162.89,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -455,6 +442,26 @@
       "pnl": 131.25,
       "ret_pct": 9.67,
       "equity": 1488.89
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "MRNA",
+      "qty": 10,
+      "fill": 274.39,
+      "fill_time": "10:27",
+      "stop": 241.56,
+      "target": null,
+      "max_loss": 328.3,
+      "or_high": 262.03,
+      "or_low": 241.57,
+      "leverage": 2.0,
+      "range_pct": 8.47,
+      "exit": 241.79,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -326.0,
+      "ret_pct": -21.9,
+      "equity": 1162.89
     }
   ]
 }
