@@ -1,7 +1,20 @@
 {
   "start": 500,
   "equity": 1488.89,
-  "open": null,
+  "open": {
+    "date": "2026-12-17",
+    "symbol": "MRNA",
+    "qty": 10,
+    "fill": 274.39,
+    "fill_time": "10:27",
+    "stop": 241.56,
+    "target": null,
+    "max_loss": 328.3,
+    "or_high": 262.03,
+    "or_low": 241.57,
+    "leverage": 2.0,
+    "range_pct": 8.47
+  },
   "days": [
     {
       "date": "2026-11-16",
