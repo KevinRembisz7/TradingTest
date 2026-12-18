@@ -26,8 +26,8 @@ def row(name, d):
             "max_loss": d.get("max_loss")}
 
 
-def multishot_days():
-    path = P("ledger_multi.json")
+def multishot_days(name="MULTISHOT", fn="ledger_multi.json"):
+    path = P(fn)
     if not os.path.exists(path):
         return []
     with open(path) as f:
@@ -41,7 +41,7 @@ def multishot_days():
         end = ts[-1]["equity"]
         start = end - pnl
         first, last = ts[0], ts[-1]
-        r = row("MULTISHOT", dict(first, exit=last["exit"], exit_time=last["exit_time"],
+        r = row(name, dict(first, exit=last["exit"], exit_time=last["exit_time"],
                                   pnl=pnl, equity=end,
                                   ret_pct=round(pnl / start * 100, 2) if start else 0.0))
         r["symbol"] = "+".join(t["symbol"] for t in ts)
@@ -58,8 +58,9 @@ def main(out_dir):
         with open(P(fn)) as f:
             rows += [row(name, d) for d in json.load(f)["days"]]
     rows += multishot_days()
+    rows += multishot_days("LIVESHOT", "ledger_live.json")
     meta = [{"label": "Source", "value": "paper/ledger.json (SAFE), ledger_allin.json (ALL-IN), ledger_moon.json "
-             "(MOONSHOT), ledger_multi.json (MULTISHOT, rolled up per day); repo TradingTest, branch claude/great-fermat-8g0w7r"},
+             "(MOONSHOT), ledger_multi.json (MULTISHOT) and ledger_live.json (LIVESHOT), both rolled up per day; repo TradingTest, branch claude/great-fermat-8g0w7r"},
             {"label": "Made by", "value": "python3 paper/export_dash.py after each settle; simulated fills, no broker"}]
     with open(os.path.join(out_dir, "live_days.json"), "w") as f:
         json.dump({"rows": rows, "meta": meta}, f, indent=1)

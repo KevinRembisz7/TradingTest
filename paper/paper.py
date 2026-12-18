@@ -96,7 +96,10 @@ def finnhub_price(symbol):
     proxy (environment secret for finnhub.io), never stored in this repo."""
     url = "https://finnhub.io/api/v1/quote?symbol=%s" % symbol
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "paper-desk"})
+        hdr = {"User-Agent": "paper-desk"}
+        if os.environ.get("FINNHUB_KEY"):  # your own computer; in the cloud the proxy adds it
+            hdr["X-Finnhub-Token"] = os.environ["FINNHUB_KEY"].strip()
+        req = urllib.request.Request(url, headers=hdr)
         with urllib.request.urlopen(req, timeout=10) as r:
             q = json.load(r)
     except Exception:

@@ -29,7 +29,7 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "paper", "ledger_real.json")
 SOURCES = (("SAFE", "ledger.json"), ("ALL-IN", "ledger_allin.json"), ("MOONSHOT", "ledger_moon.json"),
-           ("MULTISHOT", "ledger_multi.json"))
+           ("MULTISHOT", "ledger_multi.json"), ("LIVESHOT", "ledger_live.json"))
 START = 500.0
 FX_FEE = 2.00
 MARGIN_MIN = 2000.0
@@ -96,7 +96,7 @@ def replay(name, sim_days):
             ex = base_exit * (1 - s)
         ex = round(ex, 2)
         qty, why = size(name, eq, entry, d["stop"])
-        moon = name in ("MOONSHOT", "MULTISHOT")
+        moon = name in ("MOONSHOT", "MULTISHOT", "LIVESHOT")
         lev = 2.0 if (moon and eq >= MARGIN_MIN) else (1.0 if moon else None)
         if qty < 1:
             days.append({"date": d["date"], "symbol": d["symbol"], "qty": 0, "pnl": 0.0,
