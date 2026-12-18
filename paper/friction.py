@@ -15,7 +15,7 @@ same stop and target, same exit reason), with these costs:
             in a fast tape); target exits fill at the limit (no slippage).
   FEES      IBKR Tiered-style: $0.0035 a share, $0.35 minimum, 1% maximum, per order
             (2 orders a trade). The Fixed plan's $1 minimum would roughly triple fees here.
-  MARGIN    MOONSHOT gets 2x only while its account is at least $2,000
+  MARGIN    MOONSHOT and MULTISHOT get 2x only while its account is at least $2,000
             (the usual margin-account minimum); below that it is cash only.
   SIZING    re-done on the real-ish account and real-ish entry price, so a
             trade that no longer fits (e.g. SAFE's 2% rule) is skipped.
@@ -28,7 +28,8 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "paper", "ledger_real.json")
-SOURCES = (("SAFE", "ledger.json"), ("ALL-IN", "ledger_allin.json"), ("MOONSHOT", "ledger_moon.json"))
+SOURCES = (("SAFE", "ledger.json"), ("ALL-IN", "ledger_allin.json"), ("MOONSHOT", "ledger_moon.json"),
+           ("MULTISHOT", "ledger_multi.json"))
 START = 500.0
 FX_FEE = 2.00
 MARGIN_MIN = 2000.0
@@ -95,7 +96,8 @@ def replay(name, sim_days):
             ex = base_exit * (1 - s)
         ex = round(ex, 2)
         qty, why = size(name, eq, entry, d["stop"])
-        lev = 2.0 if (name == "MOONSHOT" and eq >= MARGIN_MIN) else (1.0 if name == "MOONSHOT" else None)
+        moon = name in ("MOONSHOT", "MULTISHOT")
+        lev = 2.0 if (moon and eq >= MARGIN_MIN) else (1.0 if moon else None)
         if qty < 1:
             days.append({"date": d["date"], "symbol": d["symbol"], "qty": 0, "pnl": 0.0,
                          "equity": round(eq, 2), "how": "skipped", "note": why,
@@ -123,9 +125,13 @@ def replay(name, sim_days):
 def rebuild():
     out = {"model": __doc__.split("    python3")[0].strip(), "portfolios": {}}
     for name, fn in SOURCES:
-        with open(os.path.join(ROOT, "paper", fn)) as f:
+        path = os.path.join(ROOT, "paper", fn)
+        if not os.path.exists(path):
+            continue
+        with open(path) as f:
             sim = json.load(f)
-        out["portfolios"][name] = dict(replay(name, sim["days"]), sim_equity=sim["equity"])
+        rows = sim.get("days", sim.get("trades", []))
+        out["portfolios"][name] = dict(replay(name, rows), sim_equity=sim["equity"])
     with open(OUT, "w") as f:
         json.dump(out, f, indent=2)
         f.write("\n")

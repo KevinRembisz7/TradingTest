@@ -405,6 +405,11 @@ if __name__ == "__main__":
     rc = {"entry": entry, "settle": settle, "report": report}[cmd]()
     if cmd in ("settle", "report"):
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import multishot  # MULTISHOT: the all-day, multi-trade MOONSHOT
+        if cmd == "settle":
+            multishot.settle()
+        print()
+        multishot.report()
         import friction  # REAL-ISH ledgers: same picks, real-world friction
         print()
         friction.summary(friction.rebuild())

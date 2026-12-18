@@ -1,5 +1,5 @@
 {
-  "model": "REAL-ISH ledgers: the same daily picks as the sim, replayed with real-world friction.\n\nThe sim (paper.py) fills at the quoted price + 1 cent and exits exactly at stops\nand targets. A real Canadian cash/margin account would not. This rebuilds three\n\"real-ish\" ledgers from the sim's own trade log (same stock, same entry time,\nsame stop and target, same exit reason), with these costs:\n\n  FX        one-time CAD->USD conversion at the start: $2.00 (IBKR-style).\n            (A bank conversion would cost about 1.5-2.5%; not modeled.)\n  SPREAD    each fill pays a slippage s of the price:\n              price tier: <$10 0.40%, <$50 0.15%, <$200 0.05%, else 0.03%\n              + 5% of the opening-range width (wild opens = wide spreads)\n            entry and 3:55 market exits pay s; stop exits pay 2s (stops fill\n            in a fast tape); target exits fill at the limit (no slippage).\n  FEES      IBKR Tiered-style: $0.0035 a share, $0.35 minimum, 1% maximum, per order\n            (2 orders a trade). The Fixed plan's $1 minimum would roughly triple fees here.\n  MARGIN    MOONSHOT gets 2x only while its account is at least $2,000\n            (the usual margin-account minimum); below that it is cash only.\n  SIZING    re-done on the real-ish account and real-ish entry price, so a\n            trade that no longer fits (e.g. SAFE's 2% rule) is skipped.",
+  "model": "REAL-ISH ledgers: the same daily picks as the sim, replayed with real-world friction.\n\nThe sim (paper.py) fills at the quoted price + 1 cent and exits exactly at stops\nand targets. A real Canadian cash/margin account would not. This rebuilds three\n\"real-ish\" ledgers from the sim's own trade log (same stock, same entry time,\nsame stop and target, same exit reason), with these costs:\n\n  FX        one-time CAD->USD conversion at the start: $2.00 (IBKR-style).\n            (A bank conversion would cost about 1.5-2.5%; not modeled.)\n  SPREAD    each fill pays a slippage s of the price:\n              price tier: <$10 0.40%, <$50 0.15%, <$200 0.05%, else 0.03%\n              + 5% of the opening-range width (wild opens = wide spreads)\n            entry and 3:55 market exits pay s; stop exits pay 2s (stops fill\n            in a fast tape); target exits fill at the limit (no slippage).\n  FEES      IBKR Tiered-style: $0.0035 a share, $0.35 minimum, 1% maximum, per order\n            (2 orders a trade). The Fixed plan's $1 minimum would roughly triple fees here.\n  MARGIN    MOONSHOT and MULTISHOT get 2x only while its account is at least $2,000\n            (the usual margin-account minimum); below that it is cash only.\n  SIZING    re-done on the real-ish account and real-ish entry price, so a\n            trade that no longer fits (e.g. SAFE's 2% rule) is skipped.",
   "portfolios": {
     "SAFE": {
       "start": 500.0,
@@ -1367,6 +1367,13 @@
         }
       ],
       "sim_equity": 1162.89
+    },
+    "MULTISHOT": {
+      "start": 500.0,
+      "fx_fee": 2.0,
+      "equity": 498.0,
+      "days": [],
+      "sim_equity": 500.0
     }
   }
 }
