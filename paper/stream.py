@@ -40,7 +40,7 @@ import paper  # noqa: E402
 LEDGER = os.path.join(paper.ROOT, "paper", "ledger_live.json")
 LEVERAGE = 2.0
 MAX_TRADES = 6
-FIRST_ENTRY = "09:45"   # the 15-minute opening range is done
+FIRST_ENTRY = "09:50"   # first 5-minute bar after the 9:30-9:45 opening range has closed
 LAST_ENTRY = "15:00"
 FLAT_AT = "15:55"
 SCAN_EVERY = 5          # minutes between scanner runs
