@@ -91,7 +91,25 @@ def tool(script, *args):
     return p.returncode, p.stdout + p.stderr
 
 
+def finnhub_price(symbol):
+    """Live last price from Finnhub, or None. The key is added by the network
+    proxy (environment secret for finnhub.io), never stored in this repo."""
+    url = "https://finnhub.io/api/v1/quote?symbol=%s" % symbol
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "paper-desk"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            q = json.load(r)
+    except Exception:
+        return None
+    c, t = q.get("c"), q.get("t") or 0
+    if not c or time.time() - t > 15 * 60:  # missing or older than 15 minutes
+        return None
+    return c
+
+
 def chart(symbol):
+    """(live price, today's 5-minute bars). Live price: Finnhub when it answers
+    with a fresh quote, else Yahoo's. Bars always come from Yahoo."""
     url = ("https://query2.finance.yahoo.com/v8/finance/chart/%s"
            "?range=1d&interval=5m" % symbol.replace(".", "-"))
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -104,7 +122,7 @@ def chart(symbol):
         if None in (o, h, l, c):
             continue
         bars.append({"t": datetime.fromtimestamp(ts, NY), "o": o, "h": h, "l": l, "c": c})
-    return res["meta"].get("regularMarketPrice"), bars
+    return finnhub_price(symbol) or res["meta"].get("regularMarketPrice"), bars
 
 
 def entry():
