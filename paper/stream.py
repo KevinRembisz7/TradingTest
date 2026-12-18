@@ -23,7 +23,7 @@ Setup on your computer (once):
 
 Each trading day, start it any time before 9:45 ET and leave it running:
     python3 paper/stream.py run            # runs until 16:00 ET, then stops
-    python3 paper/stream.py run --push     # ...and commits + pushes ledger_live.json
+    python3 paper/stream.py run --push     # ...and pushes ledger_live.json after every buy and sell
     python3 paper/stream.py check          # test the key, the stream and the scanner
     python3 paper/stream.py report
 """
@@ -84,6 +84,11 @@ class Desk:
         self.scanning = False
         self.last_scan = 0.0
         self.connected = threading.Event()
+        self.push = False       # --push: also sync the ledger to GitHub after every buy and sell
+
+    def sync(self, what):
+        if self.push:
+            threading.Thread(target=push, args=(what,), daemon=True).start()
 
     # ------------------------------------------------------------ stream
     def on_open(self, ws):
@@ -157,6 +162,7 @@ class Desk:
                                 pnl=pnl, ret_pct=round(pnl / before * 100, 2), equity=m["equity"]))
         m["open"] = None
         save(m)
+        self.sync("sold " + pos["symbol"])
         log("LIVESHOT CLOSED %s: %d @ %.2f -> %.2f (%s) P&L $%+.2f, account $%.2f"
             % (pos["symbol"], pos["qty"], pos["fill"], exit_px, how, pnl, m["equity"]))
 
@@ -217,6 +223,7 @@ class Desk:
                     "source": "stream" if h["symbol"] in self.last else "quote"}
                 save(self.m)
                 p = self.m["open"]
+                self.sync("bought " + p["symbol"])
             self.subscribe([c["symbol"] for c in cands] + [p["symbol"]])
             log("LIVESHOT BUY #%d: %d %s @ %.2f ($%.2f on 2x) | range %.1f%% | stop %.2f | max loss $%.2f"
                 % (p["trade_no"], qty, p["symbol"], fill, qty * fill, p["range_pct"], stop, p["max_loss"]))
@@ -262,19 +269,23 @@ def wait_for_session():
             time.sleep(30)
 
 
-def push():
+PUSH_LOCK = threading.Lock()
+
+
+def push(what="end of day"):
+    """Commit and push paper/ledger_live.json (one push at a time)."""
     env = dict(os.environ, GIT_TERMINAL_PROMPT="0")  # never hang on a password prompt
 
     def git(*a):
         return subprocess.run(["git", *a], cwd=paper.ROOT, capture_output=True, text=True, env=env)
-    git("add", "paper/ledger_live.json")
-    if git("diff", "--cached", "--quiet").returncode == 0:
-        return log("push: nothing new")
-    git("commit", "-m", "LIVESHOT ledger " + paper.now_ny().strftime("%Y-%m-%d"))
-    git("pull", "--rebase", "--autostash")
-    r = git("push")
-    log("push: " + ("done" if r.returncode == 0 else r.stderr.strip()[:200]))
-
+    with PUSH_LOCK:
+        git("add", "paper/ledger_live.json")
+        if git("diff", "--cached", "--quiet").returncode == 0:
+            return log("push: nothing new")
+        git("commit", "-m", "LIVESHOT %s (%s)" % (what, paper.now_ny().strftime("%Y-%m-%d %H:%M")))
+        git("pull", "--rebase", "--autostash")
+        r = git("push")
+        log("push (%s): %s" % (what, "done" if r.returncode == 0 else r.stderr.strip()[:200]))
 
 def run(do_push=False):
     if not key():
@@ -289,6 +300,7 @@ def run(do_push=False):
             return 1
     wait_for_session()
     desk = Desk()
+    desk.push = do_push
     leftover(desk)
     if desk.m["open"]:
         desk.subs.add(desk.m["open"]["symbol"])
