@@ -265,7 +265,10 @@ def run(do_push=False):
     if not os.path.exists(os.path.join(paper.TR, "universe.txt")):
         os.makedirs(paper.TR, exist_ok=True)
         log("building the stock universe (first run only)...")
-        paper.tool("trader-scanner/scan.py", "universe")
+        code, out = paper.tool("trader-scanner/scan.py", "universe")
+        if code != 0:
+            log("universe build FAILED: " + out.strip()[-300:])
+            return 1
     desk = Desk()
     leftover(desk)
     if desk.m["open"]:
@@ -316,7 +319,15 @@ def check():
         ws.close()
     except Exception as e:  # noqa: BLE001
         print("stream: FAILED", e); ok = False
-    print("scanner:", "found" if os.path.exists(os.path.join(paper.SK, "trader-scanner", "scan.py")) else "MISSING")
+    uni = os.path.join(paper.TR, "universe.txt")
+    if not os.path.exists(uni):
+        os.makedirs(paper.TR, exist_ok=True)
+        code, out = paper.tool("trader-scanner/scan.py", "universe")
+        if code != 0:
+            print("universe: FAILED", out.strip()[-300:]); ok = False
+    if os.path.exists(uni):
+        with open(uni) as f:
+            print("universe: %d stocks" % sum(1 for _ in f))
     print("ALL GOOD" if ok else "fix the FAILED lines above")
     return 0 if ok else 1
 
