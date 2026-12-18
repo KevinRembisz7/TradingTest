@@ -1,7 +1,18 @@
 {
   "start": 500,
   "equity": 484.72,
-  "open": null,
+  "open": {
+    "date": "2026-12-18",
+    "symbol": "AAPL",
+    "qty": 1,
+    "fill": 334.9,
+    "fill_time": "10:27",
+    "stop": 329.57,
+    "target": 345.56,
+    "max_loss": 5.33,
+    "or_high": 332.82,
+    "or_low": 326.33
+  },
   "days": [
     {
       "date": "2026-11-11",

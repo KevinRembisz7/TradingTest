@@ -1,7 +1,20 @@
 {
   "start": 500,
   "equity": 1162.89,
-  "open": null,
+  "open": {
+    "date": "2026-12-18",
+    "symbol": "RGTI",
+    "qty": 183,
+    "fill": 12.65,
+    "fill_time": "10:27",
+    "stop": 10.97,
+    "target": null,
+    "max_loss": 307.44,
+    "or_high": 12.11,
+    "or_low": 10.98,
+    "leverage": 2.0,
+    "range_pct": 10.29
+  },
   "days": [
     {
       "date": "2026-11-16",
