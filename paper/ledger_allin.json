@@ -1,18 +1,7 @@
 {
   "start": 500,
-  "equity": 484.72,
-  "open": {
-    "date": "2026-12-18",
-    "symbol": "AAPL",
-    "qty": 1,
-    "fill": 334.9,
-    "fill_time": "10:27",
-    "stop": 329.57,
-    "target": 345.56,
-    "max_loss": 5.33,
-    "or_high": 332.82,
-    "or_low": 326.33
-  },
+  "equity": 487.78,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -481,6 +470,24 @@
       "pnl": -0.26,
       "ret_pct": -0.05,
       "equity": 484.72
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "AAPL",
+      "qty": 1,
+      "fill": 334.9,
+      "fill_time": "10:27",
+      "stop": 329.57,
+      "target": 345.56,
+      "max_loss": 5.33,
+      "or_high": 332.82,
+      "or_low": 326.33,
+      "exit": 337.96,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 3.06,
+      "ret_pct": 0.63,
+      "equity": 487.78
     }
   ]
 }

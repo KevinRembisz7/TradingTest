@@ -4,7 +4,7 @@
     "SAFE": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 441.96,
+      "equity": 443.45,
       "days": [
         {
           "date": "2026-11-11",
@@ -466,14 +466,32 @@
           "note": "2% rule: one share risks more than 2% at the real-ish entry",
           "sim_qty": 1,
           "sim_pnl": -0.26
+        },
+        {
+          "date": "2026-12-18",
+          "symbol": "AAPL",
+          "qty": 1,
+          "entry": 335.33,
+          "exit": 337.52,
+          "how": "flat by 15:55",
+          "slip_pct": 0.129,
+          "fees": 0.7,
+          "friction": -1.57,
+          "leverage": null,
+          "pnl": 1.49,
+          "ret_pct": 0.34,
+          "equity": 443.45,
+          "sim_qty": 1,
+          "sim_pnl": 3.06,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 489.63
+      "sim_equity": 492.69
     },
     "ALL-IN": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 432.83,
+      "equity": 434.32,
       "days": [
         {
           "date": "2026-11-11",
@@ -942,14 +960,32 @@
           "sim_qty": 1,
           "sim_pnl": -0.26,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-18",
+          "symbol": "AAPL",
+          "qty": 1,
+          "entry": 335.33,
+          "exit": 337.52,
+          "how": "flat by 15:55",
+          "slip_pct": 0.129,
+          "fees": 0.7,
+          "friction": -1.57,
+          "leverage": null,
+          "pnl": 1.49,
+          "ret_pct": 0.34,
+          "equity": 434.32,
+          "sim_qty": 1,
+          "sim_pnl": 3.06,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 484.72
+      "sim_equity": 487.78
     },
     "MOONSHOT": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 702.6,
+      "equity": 720.05,
       "days": [
         {
           "date": "2026-11-16",
@@ -1364,16 +1400,79 @@
           "sim_qty": 10,
           "sim_pnl": -326.0,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-18",
+          "symbol": "RGTI",
+          "qty": 55,
+          "entry": 12.73,
+          "exit": 13.06,
+          "how": "flat by 15:55",
+          "slip_pct": 0.665,
+          "fees": 0.7,
+          "friction": -10.05,
+          "leverage": 1.0,
+          "pnl": 17.45,
+          "ret_pct": 2.48,
+          "equity": 720.05,
+          "sim_qty": 183,
+          "sim_pnl": 91.5,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 1162.89
+      "sim_equity": 1254.39
     },
     "MULTISHOT": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 498.0,
-      "days": [],
-      "sim_equity": 500.0
+      "equity": 466.7,
+      "days": [
+        {
+          "date": "2026-12-18",
+          "symbol": "BB",
+          "qty": 36,
+          "entry": 13.48,
+          "exit": 12.63,
+          "how": "flat by 15:55",
+          "slip_pct": 1.075,
+          "fees": 0.7,
+          "friction": -10.78,
+          "leverage": 1.0,
+          "pnl": -31.3,
+          "ret_pct": -6.29,
+          "equity": 466.7,
+          "sim_qty": 74,
+          "sim_pnl": -42.18,
+          "gap_flag": false
+        }
+      ],
+      "sim_equity": 457.82
+    },
+    "LIVESHOT": {
+      "start": 500.0,
+      "fx_fee": 2.0,
+      "equity": 460.58,
+      "days": [
+        {
+          "date": "2026-12-18",
+          "symbol": "BB",
+          "qty": 36,
+          "entry": 13.65,
+          "exit": 12.63,
+          "how": "flat by 15:55",
+          "slip_pct": 1.075,
+          "fees": 0.7,
+          "friction": -11.14,
+          "leverage": 1.0,
+          "pnl": -37.42,
+          "ret_pct": -7.51,
+          "equity": 460.58,
+          "sim_qty": 74,
+          "sim_pnl": -54.02,
+          "gap_flag": false
+        }
+      ],
+      "sim_equity": 445.98
     }
   }
 }

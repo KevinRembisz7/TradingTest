@@ -1,20 +1,28 @@
 {
   "start": 500.0,
-  "equity": 500.0,
-  "open": {
-    "date": "2026-12-18",
-    "symbol": "BB",
-    "qty": 74,
-    "fill": 13.34,
-    "fill_time": "10:43",
-    "stop": 11.23,
-    "target": null,
-    "max_loss": 156.14,
-    "or_high": 13.32,
-    "or_low": 11.24,
-    "leverage": 2.0,
-    "trade_no": 1,
-    "range_pct": 18.51
-  },
-  "trades": []
+  "equity": 457.82,
+  "open": null,
+  "trades": [
+    {
+      "date": "2026-12-18",
+      "symbol": "BB",
+      "qty": 74,
+      "fill": 13.34,
+      "fill_time": "10:43",
+      "stop": 11.23,
+      "target": null,
+      "max_loss": 156.14,
+      "or_high": 13.32,
+      "or_low": 11.24,
+      "leverage": 2.0,
+      "trade_no": 1,
+      "range_pct": 18.51,
+      "exit": 12.77,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -42.18,
+      "ret_pct": -8.44,
+      "equity": 457.82
+    }
+  ]
 }

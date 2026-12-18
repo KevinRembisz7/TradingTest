@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 1162.89,
-  "open": {
-    "date": "2026-12-18",
-    "symbol": "RGTI",
-    "qty": 183,
-    "fill": 12.65,
-    "fill_time": "10:27",
-    "stop": 10.97,
-    "target": null,
-    "max_loss": 307.44,
-    "or_high": 12.11,
-    "or_low": 10.98,
-    "leverage": 2.0,
-    "range_pct": 10.29
-  },
+  "equity": 1254.39,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -475,6 +462,26 @@
       "pnl": -326.0,
       "ret_pct": -21.9,
       "equity": 1162.89
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "RGTI",
+      "qty": 183,
+      "fill": 12.65,
+      "fill_time": "10:27",
+      "stop": 10.97,
+      "target": null,
+      "max_loss": 307.44,
+      "or_high": 12.11,
+      "or_low": 10.98,
+      "leverage": 2.0,
+      "range_pct": 10.29,
+      "exit": 13.15,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 91.5,
+      "ret_pct": 7.87,
+      "equity": 1254.39
     }
   ]
 }
