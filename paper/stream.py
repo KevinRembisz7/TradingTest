@@ -246,9 +246,27 @@ def leftover(desk):
                 desk.close(exit_px, how + " (replayed)")
 
 
+def wait_for_session():
+    """Started after the close or on a weekend: sleep until 9:30 ET on the next weekday."""
+    from datetime import timedelta
+    now = paper.now_ny()
+    day = now
+    if hm(now) >= FLAT_AT or now.weekday() >= 5:
+        day = now + timedelta(days=1)
+        while day.weekday() >= 5:
+            day += timedelta(days=1)
+    start = day.replace(hour=9, minute=30, second=0, microsecond=0)
+    if start > now:
+        log("market closed. Sleeping until %s ET (keep the Mac awake)." % start.strftime("%a %b %d %H:%M"))
+        while paper.now_ny() < start:
+            time.sleep(30)
+
+
 def push():
+    env = dict(os.environ, GIT_TERMINAL_PROMPT="0")  # never hang on a password prompt
+
     def git(*a):
-        return subprocess.run(["git", *a], cwd=paper.ROOT, capture_output=True, text=True)
+        return subprocess.run(["git", *a], cwd=paper.ROOT, capture_output=True, text=True, env=env)
     git("add", "paper/ledger_live.json")
     if git("diff", "--cached", "--quiet").returncode == 0:
         return log("push: nothing new")
@@ -269,6 +287,7 @@ def run(do_push=False):
         if code != 0:
             log("universe build FAILED: " + out.strip()[-300:])
             return 1
+    wait_for_session()
     desk = Desk()
     leftover(desk)
     if desk.m["open"]:
@@ -278,8 +297,6 @@ def run(do_push=False):
     while True:
         now = paper.now_ny()
         t = hm(now)
-        if now.weekday() >= 5:
-            log("weekend, nothing to do"); break
         if t >= FLAT_AT:
             desk.flatten()
             break
