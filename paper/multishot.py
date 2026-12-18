@@ -4,8 +4,8 @@ several trades.
 
 Same as MOONSHOT for each trade: the breakout with the widest opening range %,
 2x simulated margin, stop at the bottom of the opening range, no target, out by
-15:55. The difference is the clock: `tick` runs every 30 minutes from 10:22 to
-15:52 ET. Each tick it
+15:55. The difference is the clock: `tick` runs every hour at :37 from 10:37 to
+15:37 ET (hourly is the scheduler's limit). Each tick it
   1. walks the open trade (if any) through the 5-minute bars that finished since
      the entry and closes it if the stop was hit,
   2. if flat, before 15:00 and under MAX_TRADES today, scans again and buys the
@@ -158,7 +158,7 @@ def settle():
 
 def report():
     m = load()
-    print("== MULTISHOT (wildest breakout, 2x margin, no target, re-checks every 30 min)")
+    print("== MULTISHOT (wildest breakout, 2x margin, no target, re-checks every hour)")
     print("Paper account, start $%.2f, now $%.2f (%+.2f%% total)"
           % (m["start"], m["equity"], (m["equity"] / m["start"] - 1) * 100))
     for t in m["trades"][-12:]:
