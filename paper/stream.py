@@ -304,6 +304,7 @@ def run(do_push=False):
     leftover(desk)
     if desk.m["open"]:
         desk.subs.add(desk.m["open"]["symbol"])
+    desk.sync("started")  # with --push: show the current position on the dashboard right away
     threading.Thread(target=desk.stream_forever, daemon=True).start()
     log("LIVESHOT on. Account $%.2f. Waiting for %s ET to trade." % (desk.m["equity"], FIRST_ENTRY))
     while True:
