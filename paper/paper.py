@@ -402,4 +402,10 @@ def report_one(led):
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "report"
-    sys.exit({"entry": entry, "settle": settle, "report": report}[cmd]())
+    rc = {"entry": entry, "settle": settle, "report": report}[cmd]()
+    if cmd in ("settle", "report"):
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import friction  # REAL-ISH ledgers: same picks, real-world friction
+        print()
+        friction.summary(friction.rebuild())
+    sys.exit(rc)
