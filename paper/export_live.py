@@ -17,7 +17,8 @@ import paper  # noqa: E402
 
 BOOKS = (("SAFE", "ledger.json", "days"), ("ALL-IN", "ledger_allin.json", "days"),
          ("MOONSHOT", "ledger_moon.json", "days"), ("MULTISHOT", "ledger_multi.json", "trades"),
-         ("LIVESHOT", "ledger_live.json", "trades"))
+         ("LIVESHOT", "ledger_live.json", "trades"),
+         ("RISKDESK", "ledger_risk.json", "trades"))
 
 
 def load(fn):

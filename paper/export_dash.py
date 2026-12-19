@@ -3,7 +3,8 @@
 
     python3 paper/export_dash.py OUT_DIR    # -> OUT_DIR/live_days.json, OUT_DIR/realish_days.json
 
-live_days: one row per trading day per account (SAFE, ALL-IN, MOONSHOT, MULTISHOT).
+live_days: one row per trading day per account (SAFE, ALL-IN, MOONSHOT, MULTISHOT, LIVESHOT, RISKDESK).
+risk_stamps: the Risk Desk's PASS/REJECT stamp and process grade for every closed trade.
 MULTISHOT can trade several times a day, so its trades are rolled up into one
 row per day (symbols joined with "+", P&L summed, account at the day's end).
 realish_days: one row per trade from paper/ledger_real.json.
@@ -59,8 +60,9 @@ def main(out_dir):
             rows += [row(name, d) for d in json.load(f)["days"]]
     rows += multishot_days()
     rows += multishot_days("LIVESHOT", "ledger_live.json")
+    rows += multishot_days("RISKDESK", "ledger_risk.json")
     meta = [{"label": "Source", "value": "paper/ledger.json (SAFE), ledger_allin.json (ALL-IN), ledger_moon.json "
-             "(MOONSHOT), ledger_multi.json (MULTISHOT) and ledger_live.json (LIVESHOT), both rolled up per day; repo TradingTest, branch claude/great-fermat-8g0w7r"},
+             "(MOONSHOT), ledger_multi.json (MULTISHOT), ledger_live.json (LIVESHOT) and ledger_risk.json (RISKDESK), the last three rolled up per day; repo TradingTest, branch claude/great-fermat-8g0w7r"},
             {"label": "Made by", "value": "python3 paper/export_dash.py after each settle; simulated fills, no broker"}]
     with open(os.path.join(out_dir, "live_days.json"), "w") as f:
         json.dump({"rows": rows, "meta": meta}, f, indent=1)
@@ -80,6 +82,15 @@ def main(out_dir):
               "MOONSHOT/MULTISHOT 2x margin only at $2,000+; re-sized on the real-ish account"}]
     with open(os.path.join(out_dir, "realish_days.json"), "w") as f:
         json.dump({"rows": rrows, "meta": rmeta}, f, indent=1)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import riskdesk
+    j = riskdesk.stamp_all()
+    smeta = [{"label": "Source", "value": "paper/risk_journal.json, built by python3 paper/riskdesk.py stamp-all"},
+             {"label": "Limits", "value": "%s: stressed risk <= 2%% of the account, cash under $2,000 (2x above), "
+              "entry <= 3%% over the range high, -4%% daily loss stop, no repeat symbol, one position" % j["limits"]},
+             {"label": "Modeled on", "value": "the hypergrok trading desk's Risk Manager (MIT); stamps never block a trade"}]
+    with open(os.path.join(out_dir, "risk_stamps.json"), "w") as f:
+        json.dump({"rows": j["rows"], "meta": smeta}, f, indent=1)
     print("wrote %d live rows, %d real-ish rows to %s" % (len(rows), len(rrows), out_dir))
 
 
