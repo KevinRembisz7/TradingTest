@@ -17,7 +17,7 @@ talks to a broker and never places a real order.
 
 Setup on your computer (once):
     git clone <your TradingTest repo> && cd TradingTest
-    git checkout claude/great-fermat-8g0w7r
+    git checkout main
     pip install websocket-client tzdata
     set the FINNHUB_KEY environment variable to your Finnhub key (never commit it)
 
