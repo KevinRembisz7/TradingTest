@@ -1,7 +1,21 @@
 {
   "start": 500.0,
   "equity": 457.82,
-  "open": null,
+  "open": {
+    "date": "2026-12-21",
+    "symbol": "CSBR",
+    "qty": 55,
+    "fill": 16.61,
+    "fill_time": "10:43",
+    "stop": 12.31,
+    "target": null,
+    "max_loss": 236.5,
+    "or_high": 15.8,
+    "or_low": 12.32,
+    "leverage": 2.0,
+    "trade_no": 1,
+    "range_pct": 28.25
+  },
   "trades": [
     {
       "date": "2026-12-18",
