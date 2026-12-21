@@ -1,7 +1,18 @@
 {
   "start": 500,
   "equity": 487.78,
-  "open": null,
+  "open": {
+    "date": "2026-12-21",
+    "symbol": "FCX",
+    "qty": 9,
+    "fill": 51.05,
+    "fill_time": "10:26",
+    "stop": 50.67,
+    "target": 51.81,
+    "max_loss": 3.42,
+    "or_high": 50.98,
+    "or_low": 50.36
+  },
   "days": [
     {
       "date": "2026-11-11",
