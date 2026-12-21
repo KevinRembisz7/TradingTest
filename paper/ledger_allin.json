@@ -1,18 +1,7 @@
 {
   "start": 500,
-  "equity": 487.78,
-  "open": {
-    "date": "2026-12-21",
-    "symbol": "FCX",
-    "qty": 9,
-    "fill": 51.05,
-    "fill_time": "10:26",
-    "stop": 50.67,
-    "target": 51.81,
-    "max_loss": 3.42,
-    "or_high": 50.98,
-    "or_low": 50.36
-  },
+  "equity": 490.84,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -499,6 +488,24 @@
       "pnl": 3.06,
       "ret_pct": 0.63,
       "equity": 487.78
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "FCX",
+      "qty": 9,
+      "fill": 51.05,
+      "fill_time": "10:26",
+      "stop": 50.67,
+      "target": 51.81,
+      "max_loss": 3.42,
+      "or_high": 50.98,
+      "or_low": 50.36,
+      "exit": 51.39,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 3.06,
+      "ret_pct": 0.63,
+      "equity": 490.84
     }
   ]
 }

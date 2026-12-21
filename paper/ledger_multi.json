@@ -1,21 +1,7 @@
 {
   "start": 500.0,
-  "equity": 457.82,
-  "open": {
-    "date": "2026-12-21",
-    "symbol": "CSBR",
-    "qty": 55,
-    "fill": 16.61,
-    "fill_time": "10:43",
-    "stop": 12.31,
-    "target": null,
-    "max_loss": 236.5,
-    "or_high": 15.8,
-    "or_low": 12.32,
-    "leverage": 2.0,
-    "trade_no": 1,
-    "range_pct": 28.25
-  },
+  "equity": 267.52,
+  "open": null,
   "trades": [
     {
       "date": "2026-12-18",
@@ -37,6 +23,27 @@
       "pnl": -42.18,
       "ret_pct": -8.44,
       "equity": 457.82
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "CSBR",
+      "qty": 55,
+      "fill": 16.61,
+      "fill_time": "10:43",
+      "stop": 12.31,
+      "target": null,
+      "max_loss": 236.5,
+      "or_high": 15.8,
+      "or_low": 12.32,
+      "leverage": 2.0,
+      "trade_no": 1,
+      "range_pct": 28.25,
+      "exit": 13.15,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -190.3,
+      "ret_pct": -41.57,
+      "equity": 267.52
     }
   ]
 }

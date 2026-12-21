@@ -4,7 +4,7 @@
     "SAFE": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 443.45,
+      "equity": 444.29,
       "days": [
         {
           "date": "2026-11-11",
@@ -484,14 +484,32 @@
           "sim_qty": 1,
           "sim_pnl": 3.06,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-21",
+          "symbol": "FCX",
+          "qty": 7,
+          "entry": 51.11,
+          "exit": 51.33,
+          "how": "flat by 15:55",
+          "slip_pct": 0.112,
+          "fees": 0.7,
+          "friction": -1.54,
+          "leverage": null,
+          "pnl": 0.84,
+          "ret_pct": 0.19,
+          "equity": 444.29,
+          "sim_qty": 8,
+          "sim_pnl": 2.72,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 492.69
+      "sim_equity": 495.41
     },
     "ALL-IN": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 434.32,
+      "equity": 435.38,
       "days": [
         {
           "date": "2026-11-11",
@@ -978,14 +996,32 @@
           "sim_qty": 1,
           "sim_pnl": 3.06,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-21",
+          "symbol": "FCX",
+          "qty": 8,
+          "entry": 51.11,
+          "exit": 51.33,
+          "how": "flat by 15:55",
+          "slip_pct": 0.112,
+          "fees": 0.7,
+          "friction": -1.66,
+          "leverage": null,
+          "pnl": 1.06,
+          "ret_pct": 0.24,
+          "equity": 435.38,
+          "sim_qty": 9,
+          "sim_pnl": 3.06,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 487.78
+      "sim_equity": 490.84
     },
     "MOONSHOT": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 720.05,
+      "equity": 581.63,
       "days": [
         {
           "date": "2026-11-16",
@@ -1418,14 +1454,32 @@
           "sim_qty": 183,
           "sim_pnl": 91.5,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-21",
+          "symbol": "CSBR",
+          "qty": 44,
+          "entry": 16.07,
+          "exit": 12.94,
+          "how": "flat by 15:55",
+          "slip_pct": 1.562,
+          "fees": 0.7,
+          "friction": -20.94,
+          "leverage": 1.0,
+          "pnl": -138.42,
+          "ret_pct": -19.22,
+          "equity": 581.63,
+          "sim_qty": 158,
+          "sim_pnl": -421.86,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 1254.39
+      "sim_equity": 832.53
     },
     "MULTISHOT": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 466.7,
+      "equity": 359.89,
       "days": [
         {
           "date": "2026-12-18",
@@ -1444,9 +1498,27 @@
           "sim_qty": 74,
           "sim_pnl": -42.18,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-21",
+          "symbol": "CSBR",
+          "qty": 27,
+          "entry": 16.87,
+          "exit": 12.94,
+          "how": "flat by 15:55",
+          "slip_pct": 1.562,
+          "fees": 0.7,
+          "friction": -13.39,
+          "leverage": 1.0,
+          "pnl": -106.81,
+          "ret_pct": -22.89,
+          "equity": 359.89,
+          "sim_qty": 55,
+          "sim_pnl": -190.3,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 457.82
+      "sim_equity": 267.52
     },
     "LIVESHOT": {
       "start": 500.0,
@@ -1477,9 +1549,28 @@
     "RISKDESK": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 498.0,
-      "days": [],
-      "sim_equity": 500.0
+      "equity": 490.96,
+      "days": [
+        {
+          "date": "2026-12-21",
+          "symbol": "CSBR",
+          "qty": 2,
+          "entry": 16.17,
+          "exit": 12.94,
+          "how": "flat by 15:55",
+          "slip_pct": 1.562,
+          "fees": 0.58,
+          "friction": -1.5,
+          "leverage": null,
+          "pnl": -7.04,
+          "ret_pct": -1.41,
+          "equity": 490.96,
+          "sim_qty": 2,
+          "sim_pnl": -5.54,
+          "gap_flag": false
+        }
+      ],
+      "sim_equity": 494.46
     }
   }
 }
