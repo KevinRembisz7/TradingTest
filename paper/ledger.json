@@ -1,19 +1,7 @@
 {
   "start": 500.0,
-  "equity": 495.41,
-  "open": {
-    "date": "2026-12-22",
-    "symbol": "AMZN",
-    "qty": 1,
-    "fill": 272.19,
-    "fill_time": "10:28",
-    "stop": 270.76,
-    "target": 275.05,
-    "max_loss": 1.43,
-    "or_high": 271.65,
-    "or_low": 269.88,
-    "skipped": []
-  },
+  "equity": 493.97,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -518,6 +506,24 @@
       "pnl": 2.72,
       "ret_pct": 0.55,
       "equity": 495.41
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "AMZN",
+      "qty": 1,
+      "fill": 272.19,
+      "fill_time": "10:28",
+      "stop": 270.76,
+      "target": 275.05,
+      "max_loss": 1.43,
+      "or_high": 271.65,
+      "or_low": 269.88,
+      "exit": 270.75,
+      "exit_how": "stop",
+      "exit_time": "11:35",
+      "pnl": -1.44,
+      "ret_pct": -0.29,
+      "equity": 493.97
     }
   ]
 }

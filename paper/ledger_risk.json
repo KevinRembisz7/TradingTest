@@ -1,23 +1,7 @@
 {
   "start": 500.0,
-  "equity": 494.46,
-  "open": {
-    "date": "2026-12-22",
-    "symbol": "MP",
-    "fill": 40.56,
-    "stop": 37.55,
-    "or_high": 39.63,
-    "or_low": 37.56,
-    "qty": 2,
-    "fill_time": "10:46",
-    "target": null,
-    "max_loss": 7.36,
-    "risk_pct": 1.49,
-    "leverage": 0.16,
-    "trade_no": 1,
-    "stamp": "RISK | RISKDESK 2026-12-22 MP | PASS | 2 sh, stressed risk 1.49%",
-    "range_pct": 5.51
-  },
+  "equity": 494.72,
+  "open": null,
   "trades": [
     {
       "date": "2026-12-21",
@@ -41,6 +25,29 @@
       "pnl": -5.54,
       "ret_pct": -1.11,
       "equity": 494.46
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "MP",
+      "fill": 40.56,
+      "stop": 37.55,
+      "or_high": 39.63,
+      "or_low": 37.56,
+      "qty": 2,
+      "fill_time": "10:46",
+      "target": null,
+      "max_loss": 7.36,
+      "risk_pct": 1.49,
+      "leverage": 0.16,
+      "trade_no": 1,
+      "stamp": "RISK | RISKDESK 2026-12-22 MP | PASS | 2 sh, stressed risk 1.49%",
+      "range_pct": 5.51,
+      "exit": 40.69,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 0.26,
+      "ret_pct": 0.05,
+      "equity": 494.72
     }
   ],
   "rejects": [

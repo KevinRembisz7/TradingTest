@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 832.53,
-  "open": {
-    "date": "2026-12-22",
-    "symbol": "MP",
-    "qty": 40,
-    "fill": 40.78,
-    "fill_time": "10:28",
-    "stop": 37.55,
-    "target": null,
-    "max_loss": 129.2,
-    "or_high": 39.63,
-    "or_low": 37.56,
-    "leverage": 2.0,
-    "range_pct": 5.51
-  },
+  "equity": 828.93,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -515,6 +502,26 @@
       "pnl": -421.86,
       "ret_pct": -33.63,
       "equity": 832.53
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "MP",
+      "qty": 40,
+      "fill": 40.78,
+      "fill_time": "10:28",
+      "stop": 37.55,
+      "target": null,
+      "max_loss": 129.2,
+      "or_high": 39.63,
+      "or_low": 37.56,
+      "leverage": 2.0,
+      "range_pct": 5.51,
+      "exit": 40.69,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -3.6,
+      "ret_pct": -0.43,
+      "equity": 828.93
     }
   ]
 }
