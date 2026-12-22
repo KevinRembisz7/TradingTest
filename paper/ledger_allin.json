@@ -1,7 +1,18 @@
 {
   "start": 500,
   "equity": 490.84,
-  "open": null,
+  "open": {
+    "date": "2026-12-22",
+    "symbol": "AMZN",
+    "qty": 1,
+    "fill": 272.19,
+    "fill_time": "10:28",
+    "stop": 270.76,
+    "target": 275.05,
+    "max_loss": 1.43,
+    "or_high": 271.65,
+    "or_low": 269.88
+  },
   "days": [
     {
       "date": "2026-11-11",
