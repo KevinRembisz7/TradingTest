@@ -1,7 +1,21 @@
 {
   "start": 500.0,
   "equity": 267.52,
-  "open": null,
+  "open": {
+    "date": "2026-12-22",
+    "symbol": "MP",
+    "qty": 13,
+    "fill": 40.69,
+    "fill_time": "10:41",
+    "stop": 37.55,
+    "target": null,
+    "max_loss": 40.82,
+    "or_high": 39.63,
+    "or_low": 37.56,
+    "leverage": 2.0,
+    "trade_no": 1,
+    "range_pct": 5.51
+  },
   "trades": [
     {
       "date": "2026-12-18",

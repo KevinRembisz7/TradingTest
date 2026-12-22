@@ -1,7 +1,23 @@
 {
   "start": 500.0,
   "equity": 494.46,
-  "open": null,
+  "open": {
+    "date": "2026-12-22",
+    "symbol": "MP",
+    "fill": 40.56,
+    "stop": 37.55,
+    "or_high": 39.63,
+    "or_low": 37.56,
+    "qty": 2,
+    "fill_time": "10:46",
+    "target": null,
+    "max_loss": 7.36,
+    "risk_pct": 1.49,
+    "leverage": 0.16,
+    "trade_no": 1,
+    "stamp": "RISK | RISKDESK 2026-12-22 MP | PASS | 2 sh, stressed risk 1.49%",
+    "range_pct": 5.51
+  },
   "trades": [
     {
       "date": "2026-12-21",
@@ -31,6 +47,11 @@
     {
       "date": "2026-12-21",
       "time": "10:47",
+      "passed_over": []
+    },
+    {
+      "date": "2026-12-22",
+      "time": "10:46",
       "passed_over": []
     }
   ]
