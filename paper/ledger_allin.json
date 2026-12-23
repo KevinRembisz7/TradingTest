@@ -1,7 +1,18 @@
 {
   "start": 500,
   "equity": 489.4,
-  "open": null,
+  "open": {
+    "date": "2026-12-23",
+    "symbol": "UL",
+    "qty": 7,
+    "fill": 65.51,
+    "fill_time": "10:27",
+    "stop": 65.4,
+    "target": 65.73,
+    "max_loss": 0.77,
+    "or_high": 65.49,
+    "or_low": 65.31
+  },
   "days": [
     {
       "date": "2026-11-11",

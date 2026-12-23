@@ -1,7 +1,21 @@
 {
   "start": 500.0,
   "equity": 493.97,
-  "open": null,
+  "open": {
+    "date": "2026-12-23",
+    "symbol": "UL",
+    "qty": 6,
+    "fill": 65.51,
+    "fill_time": "10:27",
+    "stop": 65.4,
+    "target": 65.73,
+    "max_loss": 0.66,
+    "or_high": 65.49,
+    "or_low": 65.31,
+    "skipped": [
+      "MCK: sizing refused (No order: one share of MCK costs $1,092.26, more than your position cap limit (90% of $493)"
+    ]
+  },
   "days": [
     {
       "date": "2026-11-11",
