@@ -1,18 +1,7 @@
 {
   "start": 500,
-  "equity": 489.4,
-  "open": {
-    "date": "2026-12-23",
-    "symbol": "UL",
-    "qty": 7,
-    "fill": 65.51,
-    "fill_time": "10:27",
-    "stop": 65.4,
-    "target": 65.73,
-    "max_loss": 0.77,
-    "or_high": 65.49,
-    "or_low": 65.31
-  },
+  "equity": 488.56,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -535,6 +524,24 @@
       "pnl": -1.44,
       "ret_pct": -0.29,
       "equity": 489.4
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "UL",
+      "qty": 7,
+      "fill": 65.51,
+      "fill_time": "10:27",
+      "stop": 65.4,
+      "target": 65.73,
+      "max_loss": 0.77,
+      "or_high": 65.49,
+      "or_low": 65.31,
+      "exit": 65.39,
+      "exit_how": "stop",
+      "exit_time": "11:10",
+      "pnl": -0.84,
+      "ret_pct": -0.17,
+      "equity": 488.56
     }
   ]
 }

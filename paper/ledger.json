@@ -1,21 +1,7 @@
 {
   "start": 500.0,
-  "equity": 493.97,
-  "open": {
-    "date": "2026-12-23",
-    "symbol": "UL",
-    "qty": 6,
-    "fill": 65.51,
-    "fill_time": "10:27",
-    "stop": 65.4,
-    "target": 65.73,
-    "max_loss": 0.66,
-    "or_high": 65.49,
-    "or_low": 65.31,
-    "skipped": [
-      "MCK: sizing refused (No order: one share of MCK costs $1,092.26, more than your position cap limit (90% of $493)"
-    ]
-  },
+  "equity": 493.25,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -538,6 +524,24 @@
       "pnl": -1.44,
       "ret_pct": -0.29,
       "equity": 493.97
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "UL",
+      "qty": 6,
+      "fill": 65.51,
+      "fill_time": "10:27",
+      "stop": 65.4,
+      "target": 65.73,
+      "max_loss": 0.66,
+      "or_high": 65.49,
+      "or_low": 65.31,
+      "exit": 65.39,
+      "exit_how": "stop",
+      "exit_time": "11:10",
+      "pnl": -0.72,
+      "ret_pct": -0.15,
+      "equity": 493.25
     }
   ]
 }

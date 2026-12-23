@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 828.93,
-  "open": {
-    "date": "2026-12-23",
-    "symbol": "COHR",
-    "qty": 6,
-    "fill": 252.34,
-    "fill_time": "10:27",
-    "stop": 239.44,
-    "target": null,
-    "max_loss": 77.4,
-    "or_high": 250.94,
-    "or_low": 239.45,
-    "leverage": 2.0,
-    "range_pct": 4.8
-  },
+  "equity": 877.95,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -535,6 +522,26 @@
       "pnl": -3.6,
       "ret_pct": -0.43,
       "equity": 828.93
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "COHR",
+      "qty": 6,
+      "fill": 252.34,
+      "fill_time": "10:27",
+      "stop": 239.44,
+      "target": null,
+      "max_loss": 77.4,
+      "or_high": 250.94,
+      "or_low": 239.45,
+      "leverage": 2.0,
+      "range_pct": 4.8,
+      "exit": 260.51,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 49.02,
+      "ret_pct": 5.91,
+      "equity": 877.95
     }
   ]
 }
