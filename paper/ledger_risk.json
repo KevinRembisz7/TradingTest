@@ -1,7 +1,23 @@
 {
   "start": 500.0,
   "equity": 494.72,
-  "open": null,
+  "open": {
+    "date": "2026-12-23",
+    "symbol": "ALM",
+    "fill": 9.35,
+    "stop": 8.79,
+    "or_high": 9.33,
+    "or_low": 8.8,
+    "qty": 13,
+    "fill_time": "10:46",
+    "target": null,
+    "max_loss": 9.58,
+    "risk_pct": 1.94,
+    "leverage": 0.25,
+    "trade_no": 1,
+    "stamp": "RISK | RISKDESK 2026-12-23 ALM | PASS | 13 sh, stressed risk 1.94%",
+    "range_pct": 6.02
+  },
   "trades": [
     {
       "date": "2026-12-21",
@@ -58,6 +74,11 @@
     },
     {
       "date": "2026-12-22",
+      "time": "10:46",
+      "passed_over": []
+    },
+    {
+      "date": "2026-12-23",
       "time": "10:46",
       "passed_over": []
     }
