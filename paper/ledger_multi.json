@@ -1,7 +1,21 @@
 {
   "start": 500.0,
   "equity": 284.8,
-  "open": null,
+  "open": {
+    "date": "2026-12-24",
+    "symbol": "AGLT",
+    "qty": 32,
+    "fill": 17.28,
+    "fill_time": "10:42",
+    "stop": 15.27,
+    "target": null,
+    "max_loss": 64.32,
+    "or_high": 17.05,
+    "or_low": 15.28,
+    "leverage": 2.0,
+    "trade_no": 1,
+    "range_pct": 11.58
+  },
   "trades": [
     {
       "date": "2026-12-18",

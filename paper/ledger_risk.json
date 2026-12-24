@@ -1,7 +1,23 @@
 {
   "start": 500.0,
   "equity": 493.55,
-  "open": null,
+  "open": {
+    "date": "2026-12-24",
+    "symbol": "AGLT",
+    "fill": 17.33,
+    "stop": 15.27,
+    "or_high": 17.05,
+    "or_low": 15.28,
+    "qty": 4,
+    "fill_time": "10:47",
+    "target": null,
+    "max_loss": 9.83,
+    "risk_pct": 1.99,
+    "leverage": 0.14,
+    "trade_no": 1,
+    "stamp": "RISK | RISKDESK 2026-12-24 AGLT | PASS | 4 sh, stressed risk 1.99%",
+    "range_pct": 11.58
+  },
   "trades": [
     {
       "date": "2026-12-21",
@@ -87,6 +103,11 @@
     {
       "date": "2026-12-23",
       "time": "10:46",
+      "passed_over": []
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:47",
       "passed_over": []
     }
   ]
