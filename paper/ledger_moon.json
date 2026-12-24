@@ -1,6 +1,6 @@
 {
   "start": 500,
-  "equity": 1254.39,
+  "equity": 877.95,
   "open": null,
   "days": [
     {
@@ -482,6 +482,66 @@
       "pnl": 91.5,
       "ret_pct": 7.87,
       "equity": 1254.39
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "CSBR",
+      "qty": 158,
+      "fill": 15.82,
+      "fill_time": "10:26",
+      "stop": 12.31,
+      "target": null,
+      "max_loss": 554.58,
+      "or_high": 15.8,
+      "or_low": 12.32,
+      "leverage": 2.0,
+      "range_pct": 28.25,
+      "exit": 13.15,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -421.86,
+      "ret_pct": -33.63,
+      "equity": 832.53
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "MP",
+      "qty": 40,
+      "fill": 40.78,
+      "fill_time": "10:28",
+      "stop": 37.55,
+      "target": null,
+      "max_loss": 129.2,
+      "or_high": 39.63,
+      "or_low": 37.56,
+      "leverage": 2.0,
+      "range_pct": 5.51,
+      "exit": 40.69,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -3.6,
+      "ret_pct": -0.43,
+      "equity": 828.93
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "COHR",
+      "qty": 6,
+      "fill": 252.34,
+      "fill_time": "10:27",
+      "stop": 239.44,
+      "target": null,
+      "max_loss": 77.4,
+      "or_high": 250.94,
+      "or_low": 239.45,
+      "leverage": 2.0,
+      "range_pct": 4.8,
+      "exit": 260.51,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 49.02,
+      "ret_pct": 5.91,
+      "equity": 877.95
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "start": 500,
-  "equity": 487.78,
+  "equity": 488.56,
   "open": null,
   "days": [
     {
@@ -488,6 +488,60 @@
       "pnl": 3.06,
       "ret_pct": 0.63,
       "equity": 487.78
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "FCX",
+      "qty": 9,
+      "fill": 51.05,
+      "fill_time": "10:26",
+      "stop": 50.67,
+      "target": 51.81,
+      "max_loss": 3.42,
+      "or_high": 50.98,
+      "or_low": 50.36,
+      "exit": 51.39,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 3.06,
+      "ret_pct": 0.63,
+      "equity": 490.84
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "AMZN",
+      "qty": 1,
+      "fill": 272.19,
+      "fill_time": "10:28",
+      "stop": 270.76,
+      "target": 275.05,
+      "max_loss": 1.43,
+      "or_high": 271.65,
+      "or_low": 269.88,
+      "exit": 270.75,
+      "exit_how": "stop",
+      "exit_time": "11:35",
+      "pnl": -1.44,
+      "ret_pct": -0.29,
+      "equity": 489.4
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "UL",
+      "qty": 7,
+      "fill": 65.51,
+      "fill_time": "10:27",
+      "stop": 65.4,
+      "target": 65.73,
+      "max_loss": 0.77,
+      "or_high": 65.49,
+      "or_low": 65.31,
+      "exit": 65.39,
+      "exit_how": "stop",
+      "exit_time": "11:10",
+      "pnl": -0.84,
+      "ret_pct": -0.17,
+      "equity": 488.56
     }
   ]
 }

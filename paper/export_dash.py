@@ -62,7 +62,7 @@ def main(out_dir):
     rows += multishot_days("LIVESHOT", "ledger_live.json")
     rows += multishot_days("RISKDESK", "ledger_risk.json")
     meta = [{"label": "Source", "value": "paper/ledger.json (SAFE), ledger_allin.json (ALL-IN), ledger_moon.json "
-             "(MOONSHOT), ledger_multi.json (MULTISHOT), ledger_live.json (LIVESHOT) and ledger_risk.json (RISKDESK), the last three rolled up per day; repo TradingTest, branch claude/great-fermat-8g0w7r"},
+             "(MOONSHOT), ledger_multi.json (MULTISHOT), ledger_live.json (LIVESHOT) and ledger_risk.json (RISKDESK), the last three rolled up per day; repo TradingTest, branch main"},
             {"label": "Made by", "value": "python3 paper/export_dash.py after each settle; simulated fills, no broker"}]
     with open(os.path.join(out_dir, "live_days.json"), "w") as f:
         json.dump({"rows": rows, "meta": meta}, f, indent=1)

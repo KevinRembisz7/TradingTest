@@ -1,7 +1,93 @@
 {
   "start": 500.0,
-  "equity": 500.0,
+  "equity": 493.55,
   "open": null,
-  "trades": [],
-  "rejects": []
+  "trades": [
+    {
+      "date": "2026-12-21",
+      "symbol": "CSBR",
+      "fill": 15.92,
+      "stop": 12.31,
+      "or_high": 15.8,
+      "or_low": 12.32,
+      "qty": 2,
+      "fill_time": "10:47",
+      "target": null,
+      "max_loss": 8.55,
+      "risk_pct": 1.71,
+      "leverage": 0.06,
+      "trade_no": 1,
+      "stamp": "RISK | RISKDESK 2026-12-21 CSBR | PASS | 2 sh, stressed risk 1.71%",
+      "range_pct": 28.25,
+      "exit": 13.15,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -5.54,
+      "ret_pct": -1.11,
+      "equity": 494.46
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "MP",
+      "fill": 40.56,
+      "stop": 37.55,
+      "or_high": 39.63,
+      "or_low": 37.56,
+      "qty": 2,
+      "fill_time": "10:46",
+      "target": null,
+      "max_loss": 7.36,
+      "risk_pct": 1.49,
+      "leverage": 0.16,
+      "trade_no": 1,
+      "stamp": "RISK | RISKDESK 2026-12-22 MP | PASS | 2 sh, stressed risk 1.49%",
+      "range_pct": 5.51,
+      "exit": 40.69,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 0.26,
+      "ret_pct": 0.05,
+      "equity": 494.72
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "ALM",
+      "fill": 9.35,
+      "stop": 8.79,
+      "or_high": 9.33,
+      "or_low": 8.8,
+      "qty": 13,
+      "fill_time": "10:46",
+      "target": null,
+      "max_loss": 9.58,
+      "risk_pct": 1.94,
+      "leverage": 0.25,
+      "trade_no": 1,
+      "stamp": "RISK | RISKDESK 2026-12-23 ALM | PASS | 13 sh, stressed risk 1.94%",
+      "range_pct": 6.02,
+      "exit": 9.26,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -1.17,
+      "ret_pct": -0.24,
+      "equity": 493.55
+    }
+  ],
+  "rejects": [
+    {
+      "date": "2026-12-21",
+      "time": "10:47",
+      "passed_over": []
+    },
+    {
+      "date": "2026-12-22",
+      "time": "10:46",
+      "passed_over": []
+    },
+    {
+      "date": "2026-12-23",
+      "time": "10:46",
+      "passed_over": []
+    }
+  ]
 }

@@ -4,7 +4,7 @@
     "SAFE": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 443.45,
+      "equity": 439.57,
       "days": [
         {
           "date": "2026-11-11",
@@ -484,14 +484,68 @@
           "sim_qty": 1,
           "sim_pnl": 3.06,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-21",
+          "symbol": "FCX",
+          "qty": 7,
+          "entry": 51.11,
+          "exit": 51.33,
+          "how": "flat by 15:55",
+          "slip_pct": 0.112,
+          "fees": 0.7,
+          "friction": -1.54,
+          "leverage": null,
+          "pnl": 0.84,
+          "ret_pct": 0.19,
+          "equity": 444.29,
+          "sim_qty": 8,
+          "sim_pnl": 2.72,
+          "gap_flag": false
+        },
+        {
+          "date": "2026-12-22",
+          "symbol": "AMZN",
+          "qty": 1,
+          "entry": 272.36,
+          "exit": 270.42,
+          "how": "stop",
+          "slip_pct": 0.063,
+          "fees": 0.7,
+          "friction": -1.2,
+          "leverage": null,
+          "pnl": -2.64,
+          "ret_pct": -0.59,
+          "equity": 441.65,
+          "sim_qty": 1,
+          "sim_pnl": -1.44,
+          "gap_flag": false
+        },
+        {
+          "date": "2026-12-23",
+          "symbol": "UL",
+          "qty": 6,
+          "entry": 65.55,
+          "exit": 65.32,
+          "how": "stop",
+          "slip_pct": 0.064,
+          "fees": 0.7,
+          "friction": -1.36,
+          "leverage": null,
+          "pnl": -2.08,
+          "ret_pct": -0.47,
+          "equity": 439.57,
+          "sim_qty": 6,
+          "sim_pnl": -0.72,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 492.69
+      "sim_equity": 493.25
     },
     "ALL-IN": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 434.32,
+      "equity": 430.66,
       "days": [
         {
           "date": "2026-11-11",
@@ -978,14 +1032,68 @@
           "sim_qty": 1,
           "sim_pnl": 3.06,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-21",
+          "symbol": "FCX",
+          "qty": 8,
+          "entry": 51.11,
+          "exit": 51.33,
+          "how": "flat by 15:55",
+          "slip_pct": 0.112,
+          "fees": 0.7,
+          "friction": -1.66,
+          "leverage": null,
+          "pnl": 1.06,
+          "ret_pct": 0.24,
+          "equity": 435.38,
+          "sim_qty": 9,
+          "sim_pnl": 3.06,
+          "gap_flag": false
+        },
+        {
+          "date": "2026-12-22",
+          "symbol": "AMZN",
+          "qty": 1,
+          "entry": 272.36,
+          "exit": 270.42,
+          "how": "stop",
+          "slip_pct": 0.063,
+          "fees": 0.7,
+          "friction": -1.2,
+          "leverage": null,
+          "pnl": -2.64,
+          "ret_pct": -0.61,
+          "equity": 432.74,
+          "sim_qty": 1,
+          "sim_pnl": -1.44,
+          "gap_flag": false
+        },
+        {
+          "date": "2026-12-23",
+          "symbol": "UL",
+          "qty": 6,
+          "entry": 65.55,
+          "exit": 65.32,
+          "how": "stop",
+          "slip_pct": 0.064,
+          "fees": 0.7,
+          "friction": -1.36,
+          "leverage": null,
+          "pnl": -2.08,
+          "ret_pct": -0.48,
+          "equity": 430.66,
+          "sim_qty": 7,
+          "sim_pnl": -0.84,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 487.78
+      "sim_equity": 488.56
     },
     "MOONSHOT": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 720.05,
+      "equity": 587.79,
       "days": [
         {
           "date": "2026-11-16",
@@ -1418,14 +1526,68 @@
           "sim_qty": 183,
           "sim_pnl": 91.5,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-21",
+          "symbol": "CSBR",
+          "qty": 44,
+          "entry": 16.07,
+          "exit": 12.94,
+          "how": "flat by 15:55",
+          "slip_pct": 1.562,
+          "fees": 0.7,
+          "friction": -20.94,
+          "leverage": 1.0,
+          "pnl": -138.42,
+          "ret_pct": -19.22,
+          "equity": 581.63,
+          "sim_qty": 158,
+          "sim_pnl": -421.86,
+          "gap_flag": false
+        },
+        {
+          "date": "2026-12-22",
+          "symbol": "MP",
+          "qty": 14,
+          "entry": 40.95,
+          "exit": 40.52,
+          "how": "flat by 15:55",
+          "slip_pct": 0.426,
+          "fees": 0.7,
+          "friction": -5.46,
+          "leverage": 1.0,
+          "pnl": -6.72,
+          "ret_pct": -1.16,
+          "equity": 574.91,
+          "sim_qty": 40,
+          "sim_pnl": -3.6,
+          "gap_flag": false
+        },
+        {
+          "date": "2026-12-23",
+          "symbol": "COHR",
+          "qty": 2,
+          "entry": 253.02,
+          "exit": 259.81,
+          "how": "flat by 15:55",
+          "slip_pct": 0.27,
+          "fees": 0.7,
+          "friction": -3.46,
+          "leverage": 1.0,
+          "pnl": 12.88,
+          "ret_pct": 2.24,
+          "equity": 587.79,
+          "sim_qty": 6,
+          "sim_pnl": 49.02,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 1254.39
+      "sim_equity": 877.95
     },
     "MULTISHOT": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 466.7,
+      "equity": 363.03,
       "days": [
         {
           "date": "2026-12-18",
@@ -1444,9 +1606,63 @@
           "sim_qty": 74,
           "sim_pnl": -42.18,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-21",
+          "symbol": "CSBR",
+          "qty": 27,
+          "entry": 16.87,
+          "exit": 12.94,
+          "how": "flat by 15:55",
+          "slip_pct": 1.562,
+          "fees": 0.7,
+          "friction": -13.39,
+          "leverage": 1.0,
+          "pnl": -106.81,
+          "ret_pct": -22.89,
+          "equity": 359.89,
+          "sim_qty": 55,
+          "sim_pnl": -190.3,
+          "gap_flag": false
+        },
+        {
+          "date": "2026-12-22",
+          "symbol": "MP",
+          "qty": 8,
+          "entry": 40.86,
+          "exit": 40.52,
+          "how": "flat by 15:55",
+          "slip_pct": 0.426,
+          "fees": 0.7,
+          "friction": -3.42,
+          "leverage": 1.0,
+          "pnl": -3.42,
+          "ret_pct": -0.95,
+          "equity": 356.47,
+          "sim_qty": 13,
+          "sim_pnl": 0.0,
+          "gap_flag": false
+        },
+        {
+          "date": "2026-12-23",
+          "symbol": "COHR",
+          "qty": 1,
+          "entry": 252.55,
+          "exit": 259.81,
+          "how": "flat by 15:55",
+          "slip_pct": 0.27,
+          "fees": 0.7,
+          "friction": -2.08,
+          "leverage": 1.0,
+          "pnl": 6.56,
+          "ret_pct": 1.84,
+          "equity": 363.03,
+          "sim_qty": 2,
+          "sim_pnl": 17.28,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 457.82
+      "sim_equity": 284.8
     },
     "LIVESHOT": {
       "start": 500.0,
@@ -1477,9 +1693,64 @@
     "RISKDESK": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 498.0,
-      "days": [],
-      "sim_equity": 500.0
+      "equity": 486.5,
+      "days": [
+        {
+          "date": "2026-12-21",
+          "symbol": "CSBR",
+          "qty": 2,
+          "entry": 16.17,
+          "exit": 12.94,
+          "how": "flat by 15:55",
+          "slip_pct": 1.562,
+          "fees": 0.58,
+          "friction": -1.5,
+          "leverage": null,
+          "pnl": -7.04,
+          "ret_pct": -1.41,
+          "equity": 490.96,
+          "sim_qty": 2,
+          "sim_pnl": -5.54,
+          "gap_flag": false
+        },
+        {
+          "date": "2026-12-22",
+          "symbol": "MP",
+          "qty": 2,
+          "entry": 40.73,
+          "exit": 40.52,
+          "how": "flat by 15:55",
+          "slip_pct": 0.426,
+          "fees": 0.7,
+          "friction": -1.38,
+          "leverage": null,
+          "pnl": -1.12,
+          "ret_pct": -0.23,
+          "equity": 489.84,
+          "sim_qty": 2,
+          "sim_pnl": 0.26,
+          "gap_flag": false
+        },
+        {
+          "date": "2026-12-23",
+          "symbol": "ALM",
+          "qty": 12,
+          "entry": 9.42,
+          "exit": 9.2,
+          "how": "flat by 15:55",
+          "slip_pct": 0.701,
+          "fees": 0.7,
+          "friction": -2.26,
+          "leverage": null,
+          "pnl": -3.34,
+          "ret_pct": -0.68,
+          "equity": 486.5,
+          "sim_qty": 13,
+          "sim_pnl": -1.17,
+          "gap_flag": false
+        }
+      ],
+      "sim_equity": 493.55
     }
   }
 }
