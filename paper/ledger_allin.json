@@ -1,7 +1,18 @@
 {
   "start": 500,
   "equity": 488.56,
-  "open": null,
+  "open": {
+    "date": "2026-12-24",
+    "symbol": "ABT",
+    "qty": 4,
+    "fill": 107.4,
+    "fill_time": "10:27",
+    "stop": 107.02,
+    "target": 108.16,
+    "max_loss": 1.52,
+    "or_high": 107.3,
+    "or_low": 106.75
+  },
   "days": [
     {
       "date": "2026-11-11",
