@@ -1,18 +1,7 @@
 {
   "start": 500,
-  "equity": 488.56,
-  "open": {
-    "date": "2026-12-24",
-    "symbol": "ABT",
-    "qty": 4,
-    "fill": 107.4,
-    "fill_time": "10:27",
-    "stop": 107.02,
-    "target": 108.16,
-    "max_loss": 1.52,
-    "or_high": 107.3,
-    "or_low": 106.75
-  },
+  "equity": 491.04,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -553,6 +542,24 @@
       "pnl": -0.84,
       "ret_pct": -0.17,
       "equity": 488.56
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "ABT",
+      "qty": 4,
+      "fill": 107.4,
+      "fill_time": "10:27",
+      "stop": 107.02,
+      "target": 108.16,
+      "max_loss": 1.52,
+      "or_high": 107.3,
+      "or_low": 106.75,
+      "exit": 108.02,
+      "exit_how": "flat at the last bar",
+      "exit_time": "13:00",
+      "pnl": 2.48,
+      "ret_pct": 0.51,
+      "equity": 491.04
     }
   ]
 }

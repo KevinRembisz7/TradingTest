@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 877.95,
-  "open": {
-    "date": "2026-12-24",
-    "symbol": "AGLT",
-    "qty": 100,
-    "fill": 17.49,
-    "fill_time": "10:27",
-    "stop": 15.27,
-    "target": null,
-    "max_loss": 222.0,
-    "or_high": 17.05,
-    "or_low": 15.28,
-    "leverage": 2.0,
-    "range_pct": 11.58
-  },
+  "equity": 907.95,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -555,6 +542,26 @@
       "pnl": 49.02,
       "ret_pct": 5.91,
       "equity": 877.95
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "AGLT",
+      "qty": 100,
+      "fill": 17.49,
+      "fill_time": "10:27",
+      "stop": 15.27,
+      "target": null,
+      "max_loss": 222.0,
+      "or_high": 17.05,
+      "or_low": 15.28,
+      "leverage": 2.0,
+      "range_pct": 11.58,
+      "exit": 17.79,
+      "exit_how": "flat at the last bar",
+      "exit_time": "13:00",
+      "pnl": 30.0,
+      "ret_pct": 3.42,
+      "equity": 907.95
     }
   ]
 }

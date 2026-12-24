@@ -4,7 +4,7 @@
     "SAFE": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 439.57,
+      "equity": 440.25,
       "days": [
         {
           "date": "2026-11-11",
@@ -538,14 +538,32 @@
           "sim_qty": 6,
           "sim_pnl": -0.72,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-24",
+          "symbol": "ABT",
+          "qty": 3,
+          "entry": 107.48,
+          "exit": 107.94,
+          "how": "flat at the last bar",
+          "slip_pct": 0.076,
+          "fees": 0.7,
+          "friction": -1.18,
+          "leverage": null,
+          "pnl": 0.68,
+          "ret_pct": 0.15,
+          "equity": 440.25,
+          "sim_qty": 4,
+          "sim_pnl": 2.48,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 493.25
+      "sim_equity": 495.73
     },
     "ALL-IN": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 430.66,
+      "equity": 431.34,
       "days": [
         {
           "date": "2026-11-11",
@@ -1086,14 +1104,32 @@
           "sim_qty": 7,
           "sim_pnl": -0.84,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-24",
+          "symbol": "ABT",
+          "qty": 3,
+          "entry": 107.48,
+          "exit": 107.94,
+          "how": "flat at the last bar",
+          "slip_pct": 0.076,
+          "fees": 0.7,
+          "friction": -1.18,
+          "leverage": null,
+          "pnl": 0.68,
+          "ret_pct": 0.16,
+          "equity": 431.34,
+          "sim_qty": 4,
+          "sim_pnl": 2.48,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 488.56
+      "sim_equity": 491.04
     },
     "MOONSHOT": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 587.79,
+      "equity": 588.41,
       "days": [
         {
           "date": "2026-11-16",
@@ -1580,14 +1616,32 @@
           "sim_qty": 6,
           "sim_pnl": 49.02,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-24",
+          "symbol": "AGLT",
+          "qty": 33,
+          "entry": 17.62,
+          "exit": 17.66,
+          "how": "flat at the last bar",
+          "slip_pct": 0.729,
+          "fees": 0.7,
+          "friction": -9.28,
+          "leverage": 1.0,
+          "pnl": 0.62,
+          "ret_pct": 0.11,
+          "equity": 588.41,
+          "sim_qty": 100,
+          "sim_pnl": 30.0,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 877.95
+      "sim_equity": 907.95
     },
     "MULTISHOT": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 363.03,
+      "equity": 367.33,
       "days": [
         {
           "date": "2026-12-18",
@@ -1660,9 +1714,27 @@
           "sim_qty": 2,
           "sim_pnl": 17.28,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-24",
+          "symbol": "AGLT",
+          "qty": 20,
+          "entry": 17.41,
+          "exit": 17.66,
+          "how": "flat at the last bar",
+          "slip_pct": 0.729,
+          "fees": 0.7,
+          "friction": -5.9,
+          "leverage": 1.0,
+          "pnl": 4.3,
+          "ret_pct": 1.18,
+          "equity": 367.33,
+          "sim_qty": 32,
+          "sim_pnl": 16.32,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 284.8
+      "sim_equity": 301.12
     },
     "LIVESHOT": {
       "start": 500.0,
@@ -1693,7 +1765,7 @@
     "RISKDESK": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 486.5,
+      "equity": 486.4,
       "days": [
         {
           "date": "2026-12-21",
@@ -1748,9 +1820,27 @@
           "sim_qty": 13,
           "sim_pnl": -1.17,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-24",
+          "symbol": "AGLT",
+          "qty": 3,
+          "entry": 17.46,
+          "exit": 17.66,
+          "how": "flat at the last bar",
+          "slip_pct": 0.729,
+          "fees": 0.7,
+          "friction": -1.48,
+          "leverage": null,
+          "pnl": -0.1,
+          "ret_pct": -0.02,
+          "equity": 486.4,
+          "sim_qty": 4,
+          "sim_pnl": 1.84,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 493.55
+      "sim_equity": 495.39
     }
   }
 }

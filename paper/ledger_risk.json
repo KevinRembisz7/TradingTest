@@ -1,23 +1,7 @@
 {
   "start": 500.0,
-  "equity": 493.55,
-  "open": {
-    "date": "2026-12-24",
-    "symbol": "AGLT",
-    "fill": 17.33,
-    "stop": 15.27,
-    "or_high": 17.05,
-    "or_low": 15.28,
-    "qty": 4,
-    "fill_time": "10:47",
-    "target": null,
-    "max_loss": 9.83,
-    "risk_pct": 1.99,
-    "leverage": 0.14,
-    "trade_no": 1,
-    "stamp": "RISK | RISKDESK 2026-12-24 AGLT | PASS | 4 sh, stressed risk 1.99%",
-    "range_pct": 11.58
-  },
+  "equity": 495.39,
+  "open": null,
   "trades": [
     {
       "date": "2026-12-21",
@@ -87,6 +71,29 @@
       "pnl": -1.17,
       "ret_pct": -0.24,
       "equity": 493.55
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "AGLT",
+      "fill": 17.33,
+      "stop": 15.27,
+      "or_high": 17.05,
+      "or_low": 15.28,
+      "qty": 4,
+      "fill_time": "10:47",
+      "target": null,
+      "max_loss": 9.83,
+      "risk_pct": 1.99,
+      "leverage": 0.14,
+      "trade_no": 1,
+      "stamp": "RISK | RISKDESK 2026-12-24 AGLT | PASS | 4 sh, stressed risk 1.99%",
+      "range_pct": 11.58,
+      "exit": 17.79,
+      "exit_how": "flat at the last bar",
+      "exit_time": "13:00",
+      "pnl": 1.84,
+      "ret_pct": 0.37,
+      "equity": 495.39
     }
   ],
   "rejects": [
